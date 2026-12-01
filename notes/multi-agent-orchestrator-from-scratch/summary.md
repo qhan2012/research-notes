@@ -1,3 +1,11 @@
+---
+tags:
+  - multi-agent
+  - orchestration
+  - agent-runtime
+  - agent-harness
+---
+
 # How to Build a Multi-Agent Orchestrator from Scratch
 
 **Type:** Engineering architecture / design analysis  
