@@ -10,5 +10,6 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | --- | --- | --- |
 | [How the Claude Code team does code review](notes/claude-code-review/summary.md) | Engineering | [Original](https://claude.dev/blog/solving-code-review-at-anthropic/) |
 | [Critical thinking when agents do the work](notes/critical-thinking-agents/summary.md) | Insight | [Original](https://x.com/addyosmani/status/2117512471930167377) |
+| [How to Build a Multi-Agent Orchestrator from Scratch](notes/multi-agent-orchestrator-from-scratch/summary.md) | Engineering | [Original](https://x.com/ErwinWu000/status/2127418399672463751) |
 
 Full third-party originals are archived only when redistribution rights permit it; otherwise source records link to the originals.
