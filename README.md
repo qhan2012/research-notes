@@ -17,6 +17,8 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Harness design for long-running application development](notes/harness-design-long-running-apps/summary.md) | Engineering | [Original](https://www.anthropic.com/research/harness-design-long-running-apps) | `agent-harness` `multi-agent` `orchestration` `evaluation` `verification` |
 | [The components of agent memory](notes/components-of-agent-memory/summary.md) | Research | [Original](https://www.anthropic.com/research/components-of-agent-memory) | `memory` `context-engineering` `evaluation` `rsi` |
 | [Demystifying evals for AI agents](notes/demystifying-evals-for-ai-agents/summary.md) | Engineering | [Original](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | `evaluation` `verification` `agent-harness` |
+| [How we do agent evals at Together AI](notes/together-ai-agent-evals/summary.md) | Engineering | [Original](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai) | `evaluation` `skills` `tools` `context-engineering` |
+| [Introducing Hurdle: Run agent evals on your API, skills, and docs](notes/hurdle-agent-eval-framework/summary.md) | Engineering | [Original](https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs) | `evaluation` `agent-harness` `skills` `verification` `security` |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
