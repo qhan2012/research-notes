@@ -1,3 +1,9 @@
+---
+tags:
+  - human-ai
+  - verification
+---
+
 # Critical thinking when agents do the work
 
 **Type:** Opinion / engineering insight  
