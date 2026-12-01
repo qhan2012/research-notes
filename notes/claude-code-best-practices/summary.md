@@ -1,3 +1,12 @@
+---
+tags:
+  - agent-harness
+  - context-engineering
+  - skills
+  - verification
+  - security
+---
+
 # Best practices for Claude Code
 
 **Type:** Official engineering documentation / Agent Harness best practices  

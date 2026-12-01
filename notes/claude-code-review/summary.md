@@ -1,3 +1,10 @@
+---
+tags:
+  - verification
+  - evaluation
+  - agent-harness
+---
+
 # How the Claude Code team does code review
 
 **Type:** Engineering article  
