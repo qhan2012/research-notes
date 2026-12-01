@@ -18,7 +18,6 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [The components of agent memory](notes/components-of-agent-memory/summary.md) | Research | [Original](https://www.anthropic.com/research/components-of-agent-memory) | `memory` `context-engineering` `evaluation` `rsi` |
 | [Demystifying evals for AI agents](notes/demystifying-evals-for-ai-agents/summary.md) | Engineering | [Original](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | `evaluation` `verification` `agent-harness` |
 
-Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg '^  - memory are archived only when redistribution rights permit it; otherwise source records link to the originals.
- notes -g summary.md` to find entries by tag.
+Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
 Full third-party originals are archived only when redistribution rights permit it; otherwise source records link to the originals.
