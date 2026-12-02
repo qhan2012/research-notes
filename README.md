@@ -25,6 +25,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Unified Context Evolution for LLM Agents](notes/unified-context-evolution/summary.md) | Research | [Original](https://arxiv.org/abs/2606.02304v2) | `strategy` `memory` `skills` `context-engineering` `rsi` | 5.0 |
 | [A Practical Guide to Evaluating Agent Traces](notes/practical-guide-evaluating-agent-traces/summary.md) | Engineering | [Original](https://x.com/wjayesh/status/2127801451254845826) | `observability` `evaluation` `context-engineering` `agent-harness` `verification` | 5.0 |
 | [Using Claude Code: The unreasonable effectiveness of HTML](notes/unreasonable-effectiveness-of-html/summary.md) | Engineering | [Original](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/) | `human-ai` `agent-harness` `visualization` | 4.5 |
+| [Your Ambition is your Agent's Bottleneck](notes/agent-ambition-bottleneck/summary.md) | Insight | [Original](https://x.com/addyosmani/status/2128026328871952420) | `human-ai` `strategy` `verification` `orchestration` `rsi` | 4.5 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
