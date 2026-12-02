@@ -1,4 +1,5 @@
 ---
+rating: 4.5
 tags:
   - evaluation
   - skills
@@ -48,3 +49,7 @@ Together AI 将 Agent Experience (AX) 当作可测量的产品属性：用真实
 - 区分未检索、未应用、错误应用、环境故障等失败类型，不要把所有失败都归于 Skill。
 - 以版本化资产和评测结果作为晋升门槛，同时记录成本、延迟及约束违规。
 - 结合 [Demystifying evals](../demystifying-evals-for-ai-agents/summary.md) 和 [Hurdle](../hurdle-agent-eval-framework/summary.md) 阅读。
+
+## Rating rationale
+
+4.5/5：有失败轨迹诊断与 Skill 改进的对照数据；多项修改及任务分布限制因果归因。
