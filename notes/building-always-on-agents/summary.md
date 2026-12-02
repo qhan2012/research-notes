@@ -1,4 +1,5 @@
 ---
+rating: 4.0
 tags:
   - agent-runtime
   - orchestration
@@ -40,3 +41,7 @@ Always-on 是用户体验，不是持续调用 LLM。以事件驱动短 Run、�
 - 最小实现建议：持久化 task/event 表 + 一个 Worker + 明确的恢复规则；在确实需要时再加定时器或独立 outbox。
 - 建议测试重复 webhook、Worker 崩溃、审批延迟、旧事件重放和通知去重。
 - 与 [Scaling Managed Agents](../scaling-managed-agents/summary.md) 一起读：前者偏运行周期，后者偏组件接口。以上应用与测试为本笔记推论。
+
+## Rating rationale
+
+4.0/5：清晰解释事件驱动和跨 Run 的运行时组件；主要是架构指南，量化验证有限。
