@@ -20,6 +20,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [How we do agent evals at Together AI](notes/together-ai-agent-evals/summary.md) | Engineering | [Original](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai) | `evaluation` `skills` `tools` `context-engineering` | 4.5 |
 | [Introducing Hurdle: Run agent evals on your API, skills, and docs](notes/hurdle-agent-eval-framework/summary.md) | Engineering | [Original](https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs) | `evaluation` `agent-harness` `skills` `verification` `security` | 4.0 |
 | [Automating eval design and hillclimbing with Claude](notes/automating-eval-design-and-hillclimbing/summary.md) | Engineering | [Original](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) | `rsi` `evaluation` `skills` `agent-harness` `verification` | 5.0 |
+| [How the Claude Code team thinks about verification](notes/claude-code-verification/summary.md) | Engineering | [Original](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/) | `verification` `evaluation` `agent-harness` `skills` `rsi` | 5.0 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
