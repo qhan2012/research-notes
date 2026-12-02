@@ -29,6 +29,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Evals for AI Agents: How to Get the Most Out of Every New Model](notes/anthropic-agent-evals-webinar/summary.md) | Technical Talk | [Original](https://anthropic.ondemand.goldcast.io/on-demand/097d2ea4-05cc-4e8b-b41d-5041a744307f) | `evaluation` `verification` `agent-harness` `rsi` | 4.5 |
 | [The bitter lesson for agent memory](notes/bitter-lesson-agent-memory/summary.md) | Research | [Original](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) | `memory` `context-engineering` `rsi` `evaluation` `observability` | 5.0 |
 | [Learn Anything So Fast People Think You're Cheating](notes/learn-anything-fast/summary.md) | Insight | [Original](https://x.com/mscizzz/status/2127138717294883261) | `learning` `rsi` `evaluation` `verification` | 4.0 |
+| [Software Ate the World. Now It's Starving to Death.](notes/software-ate-the-world-now-starving/summary.md) | Insight | [Original](https://x.com/awilkinson/status/2127434438682542350) | `product-strategy` `human-ai` `agent-harness` `visualization` | 4.0 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
