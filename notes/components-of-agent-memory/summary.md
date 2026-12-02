@@ -1,4 +1,5 @@
 ---
+rating: 4.5
 tags:
   - memory
   - context-engineering
@@ -42,3 +43,7 @@ Memory 是跨 Session 保留的经验。Dreaming 使 Agent 在任务之外回看
 - 建议拆分 Memory Writing、Retrieval、Application、Utility 四类评价：无 Memory、Gold Memory、实际 Retrieval、反事实 Memory 四组；测试中固定模型与任务。
 - 建议让离线 consolidation 产生候选资产，先通过回归及 held-out task 再晋升为正式 Skill/Strategy/KB；记录负迁移和更新成本。
 - 以上评估与 RSI 资产晋升是本笔记提出的研究方案，不是原文已执行的实验。
+
+## Rating rationale
+
+4.5/5：有跨 Session 的记忆形成与应用实验，能启发系统设计；模型与多项干预的归因仍有限。

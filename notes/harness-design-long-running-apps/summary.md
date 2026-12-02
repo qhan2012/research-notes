@@ -1,4 +1,5 @@
 ---
+rating: 4.5
 tags:
   - agent-harness
   - multi-agent
@@ -43,3 +44,7 @@ tags:
 - 建议用相同模型、任务、预算做单组件 ablation，分别关闭 Planner、独立 Verifier、上下文重置，判断哪些真正必要。
 - 昂贵 GPU 优化实验可先做低成本检查，再对最有希望的候选执行完整 benchmark；这是延伸建议。
 - 该架构改善一次任务内的迭代，不自动证明跨任务 RSI。
+
+## Rating rationale
+
+4.5/5：提供独立评估、结构化交接与简化 Harness 的实际案例；控制变量和成本对照有限。

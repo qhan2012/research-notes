@@ -1,4 +1,5 @@
 ---
+rating: 4.0
 tags:
   - multi-agent
   - orchestration
@@ -100,3 +101,7 @@ Delta Sync 只能同步可序列化的对话历史/摘要，并**不能自动复
 - **When agents truly collaborate:** 只有出现频繁的 Worker-to-Worker 交流、长期会话与等待恢复需求时，再增加 Persistent Mailbox。
 - **When switching harnesses:** 显式记录全局 AppThread、各 ProviderThread 的原生 Session ID 和同步 cursor，再实现 Delta Sync。
 - **For groove / RSI（工程推论）：** 保持 Stateless Orchestrator loop；将 run state 持久化，并把 Conversation State、Execution State（Task/Dispatch）与 Knowledge State（已验证结论、策略、KB）分开。是否需要 Mailbox 由实验中的协作依赖决定，不应成为默认基础设施。
+
+## Rating rationale
+
+4.0/5：有明确的通信、持久化及恢复架构讨论；缺少可复现的比较实验。

@@ -1,4 +1,5 @@
 ---
+rating: 5.0
 tags:
   - evaluation
   - verification
@@ -42,3 +43,7 @@ Capability Eval 测新能力，Regression Eval 防止已掌握能力下降。优
 - GPU 优化示例：先验证数值正确性，再以固定 workload 测吞吐与延迟，最后检查多 shape、多配置回归。
 - 评估 RSI 更新时冻结基线及评分规则，对相同任务分配相同资源预算；同时记录失败案例与负迁移。
 - 上述 groove 设计是本笔记延伸，不是 Anthropic 对 GPU 优化的实测。
+
+## Rating rationale
+
+5.0/5：系统化、可操作且长期适用的 Agent Eval 基础方法，适合作为工程设计与评测的常备参考。

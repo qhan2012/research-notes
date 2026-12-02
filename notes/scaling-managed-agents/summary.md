@@ -1,4 +1,5 @@
 ---
+rating: 4.5
 tags:
   - agent-harness
   - agent-runtime
@@ -40,3 +41,7 @@ Anthropic 将 Session、Harness、Sandbox 从同一容器中拆开，以可替�
 - 建议先定义 ToolExecutor 与 EventStore 接口，再按真实故障场景决定是否引入远程 Sandbox。
 - 设计故障注入实验：分别在派发、外部动作提交、记录结果三个边界中断，检查任务是否丢失或重复产生副作用。
 - 对照阅读 [Multi-Agent Orchestrator](../multi-agent-orchestrator-from-scratch/summary.md)。以上实验和 groove 映射是本笔记建议，不是 Anthropic 已验证的结论。
+
+## Rating rationale
+
+4.5/5：控制面、状态和执行环境解耦的生产架构，有量化案例；外部复现与端到端对照有限。

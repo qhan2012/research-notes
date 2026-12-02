@@ -1,4 +1,5 @@
 ---
+rating: 4.5
 tags:
   - agent-harness
   - context-engineering
@@ -162,3 +163,7 @@ Agent 会在“看起来完成”时停止；要避免假完成，应给出它�
 - **For groove / RSI（工程推论）：** 保持 Stateless Orchestrator loop；Planner 选择 Strategy，Executor 执行；Verifier 使用独立的可运行证据判断；Harness 管理硬约束、隔离、成本和提交边界。将 Agent Memory 的 Retrieval、Application 与 Verification 分开评测。
 - **For expensive RSI evaluations:** 按成本和可靠性分层验证（快速局部检查 → 中等集成测试 → 昂贵 E2E）；让便宜检查先淘汰明显错误。此分层是结合 groove 需求提出的延伸，不是官方文档原有结论。
 - **For this note:** 官方文档会持续更新；复用具体命令或安全边界时，以实时原文为准。
+
+## Rating rationale
+
+4.5/5：一手工程指南，验证、约束与上下文原则可复用；部分建议依赖具体产品版本。
