@@ -22,6 +22,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Automating eval design and hillclimbing with Claude](notes/automating-eval-design-and-hillclimbing/summary.md) | Engineering | [Original](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) | `rsi` `evaluation` `skills` `agent-harness` `verification` | 5.0 |
 | [How the Claude Code team thinks about verification](notes/claude-code-verification/summary.md) | Engineering | [Original](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/) | `verification` `evaluation` `agent-harness` `skills` `rsi` | 5.0 |
 | [A Survey on Evaluation of LLM-based Agents](notes/survey-llm-agent-evaluation/summary.md) | Research | [Original](https://arxiv.org/abs/2503.16416v2) | `evaluation` `agent-harness` `memory` `verification` `rsi` | 4.5 |
+| [Unified Context Evolution for LLM Agents](notes/unified-context-evolution/summary.md) | Research | [Original](https://arxiv.org/abs/2606.02304v2) | `strategy` `memory` `skills` `context-engineering` `rsi` | 5.0 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
