@@ -87,6 +87,8 @@ Orchestrator 校验 state_version、预算、权限和约束之后再执行；Re
 
 相关笔记：[Critical thinking when agents do the work](../critical-thinking-agents/summary.md) · [Claude Code verification](../claude-code-verification/summary.md) · [Agent trace evaluation](../practical-guide-evaluating-agent-traces/summary.md)。
 
+**Follow-up design:** [MCP UI Bridge implementation plan](mcp-ui-bridge-plan.md) — 本笔记的独立工程延伸，未实现。
+
 ## Rating rationale
 
 4.5/5：有明确的工程实践与可直接参考的交互示例，将 Agent 产出从单向文本扩展到双向人机协作，具备跨场景复用价值；但文章属于个人经验，没有受控的人类理解、效率或成本对照实验。
