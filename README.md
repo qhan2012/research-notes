@@ -31,6 +31,9 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Learn Anything So Fast People Think You're Cheating](notes/learn-anything-fast/summary.md) | Insight | [Original](https://x.com/mscizzz/status/2127138717294883261) | `learning` `rsi` `evaluation` `verification` | 4.0 |
 | [Software Ate the World. Now It's Starving to Death.](notes/software-ate-the-world-now-starving/summary.md) | Insight | [Original](https://x.com/awilkinson/status/2127434438682542350) | `product-strategy` `human-ai` `agent-harness` `visualization` | 4.0 |
 | [Prompt和Skill之后，我们可能都得学一点「AI管理学」。](notes/ai-management/summary.md) | Insight | [Original](https://x.com/khazix0918/status/2127977232861974939) | `human-ai` `orchestration` `rsi` `strategy` `verification` | 4.5 |
+| [Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge](notes/calm-judge-bias/summary.md) | Research | [Original](https://arxiv.org/abs/2410.02736v2) | `judge-bias` `evaluation` `verification` | 5.0 |
+| [Assessing Judging Bias in Large Reasoning Models: An Empirical Study](notes/reasoning-model-judge-bias/summary.md) | Research | [Original](https://arxiv.org/abs/2504.09946v2) | `judge-bias` `evaluation` `verification` `rsi` | 4.5 |
+| [Treat Bias as Noise: Training Bias-Robust LLM Reasoning via Reinforcement Learning](notes/treat-bias-as-noise/summary.md) | Research | [Original](https://openreview.net/forum?id=jPnZFyHo4X) | `judge-bias` `evaluation` `verification` `rsi` `learning` | 4.5 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
