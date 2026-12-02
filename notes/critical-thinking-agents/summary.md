@@ -1,4 +1,5 @@
 ---
+rating: 4.0
 tags:
   - human-ai
   - verification
@@ -65,3 +66,7 @@ Agent 让执行、写作和编码越来越便宜，且输出通常流畅、基�
 - **After:** 问“证据支持什么、尚未证明什么”，并能解释关键结果。
 - **For Agent systems:** 对 Claim 保留假设/观测/验证状态与来源，避免未经确认的总结自动升级为事实；这是对文章观点的工程化延伸。
 - **For groove:** 让 Planner 显式记录目标和关键假设，让 Verifier 使用独立证据，并通过 Risk-based Escalation 把人的注意力集中在高风险判断上。
+
+## Rating rationale
+
+4.0/5：认知委托与独立判断的框架清晰，实践启发强；主要为观点论述，缺少系统实证。
