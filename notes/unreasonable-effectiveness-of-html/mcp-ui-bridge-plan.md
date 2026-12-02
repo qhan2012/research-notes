@@ -133,7 +133,7 @@ ssh -N -L 127.0.0.1:8765:127.0.0.1:8765 user@remote-host
 
 **MVP 先使用 declarative UI schema + trusted renderer**，支持表格、对比、单选/多选、数字预算、文本约束与提交。任务特定布局由 Agent 描述，可信代码渲染并校验；先验证双向通信是否有价值，不让任意 HTML/JS 直接获得本地权限。
 
-Phase 2 才开放 Agent-generated HTML：使用独立受限 origin 或 sandboxed iframe，不赋予同源权限；CSP 禁止外部网络、表单跳转与未授权资源，隔离本地文件、Cookie、Token 与 Agent API。仅通过受控 postMessage 通道传递 schema-validated draft，由可信外层 UI 展示最终结果并明确确认提交。验证 source/window 与消息结构；opaque origin 不能仅依赖 origin 字符串认证。任意生成脚本不得自动批准、调用工具或执行命令。对无法安全隔离的 HTML，降级为静态预览或拒绝。
+Phase 3 才开放 Agent-generated HTML：使用独立受限 origin 或 sandboxed iframe，不赋予同源权限；CSP 禁止外部网络、表单跳转与未授权资源，隔离本地文件、Cookie、Token 与 Agent API。仅通过受控 postMessage 通道传递 schema-validated draft，由可信外层 UI 展示最终结果并明确确认提交。验证 source/window 与消息结构；opaque origin 不能仅依赖 origin 字符串认证。任意生成脚本不得自动批准、调用工具或执行命令。对无法安全隔离的 HTML，降级为静态预览或拒绝。
 
 禁止任意路径读取，限制 payload 大小/类型、超时与并发请求数；渲染用户/工具输入时防 XSS，避免向第三方发送敏感日志。MCP Tool 自身权限保持 Host 的正常审批策略，不启用 blanket allow。
 
