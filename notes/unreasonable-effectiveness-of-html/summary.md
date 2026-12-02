@@ -89,6 +89,8 @@ Orchestrator 校验 state_version、预算、权限和约束之后再执行；Re
 
 **Follow-up design:** [MCP UI Bridge implementation plan](mcp-ui-bridge-plan.md) — 本笔记的独立工程延伸，未实现。
 
+**Addon:** [interactive-html / SKILL.md](addons/interactive-html/SKILL.md) — 可直接注册的通用 Agent Skill（v1.0.0），涵盖交互界面选择、HTML 生成、结构化反馈、安全与验证。默认本地文件及显式反馈；可选接入已授权且可用的 UI Bridge。独立原创实践扩展，并非作者发布的 Skill；尚未在真实 Agent Session 中验证。
+
 ## Rating rationale
 
 4.5/5：有明确的工程实践与可直接参考的交互示例，将 Agent 产出从单向文本扩展到双向人机协作，具备跨场景复用价值；但文章属于个人经验，没有受控的人类理解、效率或成本对照实验。
