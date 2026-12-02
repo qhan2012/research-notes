@@ -1,4 +1,5 @@
 ---
+rating: 4.5
 tags:
   - verification
   - evaluation
@@ -65,3 +66,7 @@ tags:
 - 同时度量 **Bug Recall、False Positives、Review Rounds、Human Time 与 Revert Rate**。
 - Agent–Reviewer Loop 应设收敛条件，出现停滞时转向重新规划，而非无限修补。
 - 对 groove 等自主 Agent 框架，可借鉴“执行者与验证者分离、证据优先、风险升级和收敛控制”；这是延伸应用，不是原文对 groove 的评估结论。
+
+## Rating rationale
+
+4.5/5：具体的多层审查机制与内部交付数据，工程参考价值高；各机制独立贡献尚不明确。
