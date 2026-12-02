@@ -1,4 +1,5 @@
 ---
+rating: 4.0
 tags:
   - evaluation
   - agent-harness
@@ -50,3 +51,7 @@ Local mode 适用于受信任任务，但不是安全 Sandbox，不能使用请�
 - 针对 GPU 优化设计低成本代理检查、完整性能评测及 held-out 复验，分别记录资源成本和置信程度。
 - 资产更新后应使用冻结的基线评测，而不是仅凭同一训练任务上的改善晋升。
 - 结合 [Together AI 的 Skill 迭代案例](../together-ai-agent-evals/summary.md) 阅读：前者提供实证动机，本篇提供工具机制。
+
+## Rating rationale
+
+4.0/5：可用的开源评测实现与明确的 Guard/Check/Judge 分工；尚未独立测试其适用范围。
