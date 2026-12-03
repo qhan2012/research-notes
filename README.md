@@ -34,6 +34,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge](notes/calm-judge-bias/summary.md) | Research | [Original](https://arxiv.org/abs/2410.02736v2) | `judge-bias` `evaluation` `verification` | 5.0 |
 | [Assessing Judging Bias in Large Reasoning Models: An Empirical Study](notes/reasoning-model-judge-bias/summary.md) | Research | [Original](https://arxiv.org/abs/2504.09946v2) | `judge-bias` `evaluation` `verification` `rsi` | 4.5 |
 | [Treat Bias as Noise: Training Bias-Robust LLM Reasoning via Reinforcement Learning](notes/treat-bias-as-noise/summary.md) | Research | [Original](https://openreview.net/forum?id=jPnZFyHo4X) | `judge-bias` `evaluation` `verification` `rsi` `learning` | 4.5 |
+| [Beyond 1M+ Tokens: New Ways to Evaluate Long-Horizon Agents](notes/agentic-evaluation/summary.md) | Engineering | [Original](https://www.judgmentlabs.ai/blogs/evaluating-long-horizon-agents) | `evaluation` `observability` `agent-harness` `verification` `context-engineering` | 5.0 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
