@@ -56,6 +56,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Learning to Learn Experiential Knowledge](notes/notetaker/summary.md) | Research | [Original](https://arxiv.org/abs/2612.06319) | `memory` `learning` `evaluation` `rsi` | 4.5 |
 | [Not Every Token Deserves Softmax](notes/attention-routing-kernels/summary.md) | Research | [Original](https://arxiv.org/abs/2612.06276) | `attention` `gpu-systems` `inference` `evaluation` | 4.5 |
 | [Agentic Geometric Perception](notes/agentic-geometric-perception/summary.md) | Research | [Original](https://arxiv.org/abs/2612.06322) | `agent-harness` `tools` `verification` `evaluation` | 4.5 |
+| [What Is Agent State?](notes/agent-state-lifecycle/summary.md) | Engineering | [Original](https://x.com/i/article/2128908564970520577) | `agent-runtime` `memory` `verification` `security` `observability` | 4.0 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
