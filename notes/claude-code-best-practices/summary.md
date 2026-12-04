@@ -164,6 +164,12 @@ Agent 会在“看起来完成”时停止；要避免假完成，应给出它�
 - **For expensive RSI evaluations:** 按成本和可靠性分层验证（快速局部检查 → 中等集成测试 → 昂贵 E2E）；让便宜检查先淘汰明显错误。此分层是结合 groove 需求提出的延伸，不是官方文档原有结论。
 - **For this note:** 官方文档会持续更新；复用具体命令或安全边界时，以实时原文为准。
 
+### Reusable skill: Agent Workspace Setup
+
+[agent-workspace-setup / SKILL.md](addons/agent-workspace-setup/SKILL.md) 将 Greg Isenberg 的 [How to get dangerously good with AI agents](https://x.com/gregisenberg/status/2128546860163879229)（2026-12-03，[英文镜像](https://www.techtwitter.com/articles/how-to-get-dangerously-good-with-ai-agents-claude-grok-bot-gemini-etc-2128546860163879229)）转化为通用 Workspace 初始化协议。原文的七部分覆盖任务 Brief、Memory、Skills、Evals、Taste、并行 Agent 与定期 Review；建议阅读价值 4.0/5，不单独索引。
+
+新增设计：按需加载上下文，将事实与偏好分离，基于真实接受/拒绝案例提议 Preference Assets，独立验收后晋升；默认从一个真实任务开始，不自动启用定时任务或覆盖现有指令。与 benchmark-builder、harness-audit 互补。该 Skill 是独立改编，原文无受控实验；尚未运行真实 Workspace 初始化或评测。原始 X 页面本次未重新核实，正文通过英文镜像阅读。
+
 ## Rating rationale
 
 4.5/5：一手工程指南，验证、约束与上下文原则可复用；部分建议依赖具体产品版本。
