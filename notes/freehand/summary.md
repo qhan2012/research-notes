@@ -120,6 +120,56 @@ TB4，63 个任务、每组五轮；差值为 Freehand 减原厂 Harness：
 
 相关笔记：[The Bitter Lesson for Agent Memory](../bitter-lesson-agent-memory/summary.md) · [Agentic Evaluation](../agentic-evaluation/summary.md) · [AI Management](../ai-management/summary.md) · [UCE](../unified-context-evolution/summary.md)。
 
+### D. Supplementary reading: Harness Failure Attribution
+
+Trackmind (@0xTrackmind), [Harness Engineering: How to Fix Your Agent Without Changing the Model](https://x.com/0xtrackmind/status/2124105677748527453), 2026-11-21 · [英文镜像](https://teapawt.net/0xTrackmind/article/2124105677748527453)。工程经验文章，建议阅读价值 4.0/5；作为 Freehand 的补充参考，不单独索引，不改变主文献评分。
+
+**原文要点**（见 “How to fix the seven failures you blame on the model” 与 “How to tell a model failure from a harness failure”）：
+
+| Failure | Harness remedy |
+| --- | --- |
+| 目标偏移 | Task contract |
+| 违反项目规范 | Context map |
+| 工具误用 | Focused tool interface |
+| 丢失决策 | Durable progress state |
+| 虚假完成 | Verification sensors |
+| 重复失败 | Exit conditions |
+| 越权操作 | Enforced boundaries |
+
+诊断先问信息是否可获得、动作是否可执行、错误是否可观测，再考虑模型能力不足。原文建议持久化进度、机械化验收、限制重试，并逐步增加必要机制。API migration 的 11/40 与 39/40 对照为文中说明性场景；作者引用真实工程经验，但未给出该数值对照的实验协议或原始记录，不能当作独立 benchmark。
+
+**独立分析：Failure attribution is a hypothesis, not a verdict.**
+
+三个问题是诊断入口，而非完备的根因分类器。信息存在于文件不等于已检索或正确理解；有权限不等于工具可用；有检查不等于检查可靠。权限拒绝也可能是预期的安全行为，不能一律视作 Harness 缺陷。应区分缺失证据、检索失败、工具失败、环境异常、评价错误及模型推理失败，允许多个原因并存或保持 UNKNOWN。原文的重复错误两次后停止属于启发式，不证明第三次一定无效。
+
+#### RSI: identify which component should evolve
+
+以下分类和修改策略是结合 Freehand 的独立建议，不是 Trackmind 已实现或验证的系统。
+
+| Attribution hypothesis | Candidate intervention | Validation |
+| --- | --- | --- |
+| Missing knowledge | KB | 检索覆盖与事实正确性 |
+| Poor experiment direction | Strategy / search policy | 单位资源的有效发现 |
+| Incorrect procedure | Skill | 操作正确性与未见任务迁移 |
+| Context delivery failure | Retrieval / context assembly | 信息可获得性及实际使用 |
+| Tool / environment failure | Tool interface / runtime | 可复现执行与错误反馈 |
+| False acceptance / rejection | Evaluator | 冻结 oracle 下的错误率 |
+| Coordination / redundant work | Workflow / state | 依赖完整性与重复工作成本 |
+
+归因应记录 failure event、expected vs. observed behavior、evidence refs、candidate causes、proposed intervention、待验证检查与不确定性。先用实际 trace 确认失败环节，再对照实验；不要因单个失败自动修改所有组件。
+
+#### Bidirectional Harness Evolution
+
+Trackmind 强调针对实际失败增加必要机制；Freehand 检验减少预设指导的效果。可综合为双向演化：添加、修改或移除可选指导均是候选操作。这里的综合原则并非两篇文章共同验证的结论。
+
+1. 冻结模型、任务、初始状态、预算、工具实际能力及外层验收契约。
+2. 选择有证据支持的归因，提出最小变更；同时考虑不改、添加、简化、删除可选机制的对照。
+3. 在同样的开发任务上运行配对试验，保留真实失败及正常通过案例；使用未见任务检查收益和负迁移。
+4. 比较 verified success、false acceptance/rejection、cost per verified success、重复故障率与安全违规；GPU 任务另计 GPU-hours。仅靠阻断全部任务降低 false acceptance 不算进步。
+5. 经独立验证、权限审批和回归检查后晋升版本；不达标则回滚，保存诊断证据。
+
+强制安全边界、资源上限和独立验收不可被演化 Agent 自行移除或弱化。可优化的是不必要的求解约束、工具呈现、上下文注入和可选角色调用。该设计延伸前文 Adaptive Harness 实验，不代表 groove 已实施。
+
 ## Rating rationale
 
 5.0/5：以可检验的跨模型、跨领域比较挑战默认 Harness 设计，通过配对统计、消融及具体执行机制提供可反复参考的实验框架。评分并不意味着其安全性、所有单项结果或长期 RSI 假说已经证实。核心研究问题是何时应该减少外部指导，而不是无条件减少所有系统组件。
