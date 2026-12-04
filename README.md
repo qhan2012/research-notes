@@ -45,6 +45,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Self-Improvement Memory Enables Continual Recursive Self-Improvement](notes/self-improvement-memory/summary.md) | Research | [Original](https://arxiv.org/abs/2611.18856v1) | `rsi` `memory` `agent-harness` `strategy` `evaluation` | 5.0 |
 | [GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance](notes/guard-rsi/summary.md) | Research | [Original](https://arxiv.org/abs/2611.23476v1) | `rsi` `evaluation` `verification` `agent-harness` `strategy` | 5.0 |
 | [pstack: practical engineering skills for coding agents](notes/pstack/summary.md) | Engineering | [Original](https://github.com/cursor/plugins/tree/main/pstack) | `agent-harness` `skills` `verification` `evaluation` `strategy` | 4.5 |
+| [We Raised $3B to Build the Best Video Game](notes/autonomous-agent-organization/summary.md) | Insight | [Original](https://x.com/walden_yan/status/2128579875783196872) | `product-strategy` `multi-agent` `orchestration` `human-ai` `agent-runtime` | 4.5 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
