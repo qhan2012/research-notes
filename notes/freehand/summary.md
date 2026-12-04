@@ -170,6 +170,12 @@ Trackmind 强调针对实际失败增加必要机制；Freehand 检验减少预�
 
 强制安全边界、资源上限和独立验收不可被演化 Agent 自行移除或弱化。可优化的是不必要的求解约束、工具呈现、上下文注入和可选角色调用。该设计延伸前文 Adaptive Harness 实验，不代表 groove 已实施。
 
+### E. Reusable skill: Harness Audit
+
+[harness-audit / SKILL.md](addons/harness-audit/SKILL.md) 将用户在对话中提供的 instruction-pruning prompt 转化为可复用实验协议：claim inventory → mechanical enforcement → factorial / text-only ablation → evidence-based retention。原始 prompt 作者及外部来源未提供，未将其归因给 Freehand 作者。
+
+该 Skill 将文本精简与新增约束的贡献分离，要求冻结外部验收、隔离试验、审计实际上下文曝光和盲评；以预注册非劣效规则、罕见任务覆盖和回滚机制决定保留、压缩或淘汰。小样本仅用于筛选，证据不足标记 INCONCLUSIVE。它是独立扩展，尚未执行真实仓库审计或验证收益。
+
 ## Rating rationale
 
 5.0/5：以可检验的跨模型、跨领域比较挑战默认 Harness 设计，通过配对统计、消融及具体执行机制提供可反复参考的实验框架。评分并不意味着其安全性、所有单项结果或长期 RSI 假说已经证实。核心研究问题是何时应该减少外部指导，而不是无条件减少所有系统组件。
