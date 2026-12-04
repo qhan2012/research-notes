@@ -48,6 +48,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [We Raised $3B to Build the Best Video Game](notes/autonomous-agent-organization/summary.md) | Insight | [Original](https://x.com/walden_yan/status/2128579875783196872) | `product-strategy` `multi-agent` `orchestration` `human-ai` `agent-runtime` | 4.5 |
 | [How to Build an Internal AI Team From Scratch](notes/internal-ai-team/summary.md) | Insight | [Original](https://x.com/joshcons0/status/2128205536097103969) | `human-ai` `product-strategy` `strategy` `evaluation` | 4.0 |
 | [Lessons from 12 Evals: Where They Break and What to Measure Instead](notes/public-evals/summary.md) | Engineering | [Original](https://eugeneyan.com/writing/public-evals) | `evaluation` `verification` `agent-harness` | 4.5 |
+| [How to build your knowledge infrastructure](notes/company-knowledge-infrastructure/summary.md) | Insight | [Original](https://x.com/i/article/2125074598740058113) | `memory` `knowledge-management` `agent-harness` `human-ai` | 4.0 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
