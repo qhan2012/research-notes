@@ -37,6 +37,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Beyond 1M+ Tokens: New Ways to Evaluate Long-Horizon Agents](notes/agentic-evaluation/summary.md) | Engineering | [Original](https://www.judgmentlabs.ai/blogs/evaluating-long-horizon-agents) | `evaluation` `observability` `agent-harness` `verification` `context-engineering` | 5.0 |
 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](notes/freehand/summary.md) | Research | [Original](https://arxiv.org/abs/2612.02442v1) | `agent-harness` `rsi` `memory` `strategy` `evaluation` | 5.0 |
 | [TrajectoryStore: Agent data has a new form](notes/trajectory-store/summary.md) | Engineering | [Original](https://www.judgmentlabs.ai/blogs/trajectorystore) | `observability` `agent-harness` `memory` `context-engineering` `evaluation` | 4.5 |
+| [A Visual Guide to Agent Harnesses](notes/visual-guide-agent-harnesses/summary.md) | Engineering | [Original](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) | `agent-harness` `agent-runtime` `memory` `skills` `context-engineering` | 4.5 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
