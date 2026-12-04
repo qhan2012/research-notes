@@ -52,6 +52,9 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](notes/gepa/summary.md) | Research | [Original](https://arxiv.org/abs/2507.19457) | `evaluation` `agent-harness` `strategy` `rsi` | 4.5 |
 | [Simplicity is Enough: ReAct Agents for Prompt Optimization](notes/reapo/summary.md) | Research | [Original](https://arxiv.org/abs/2611.36061) | `evaluation` `agent-harness` `strategy` `rsi` | 4.5 |
 | [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](notes/memory-evolution-failure-modes/summary.md) | Research | [Original](https://arxiv.org/abs/2611.39847) | `memory` `evaluation` `verification` `rsi` | 4.5 |
+| [Learning to Learn Experiential Knowledge](notes/notetaker/summary.md) | Research | [Original](https://arxiv.org/abs/2612.06319) | `memory` `learning` `evaluation` `rsi` | 4.5 |
+| [Not Every Token Deserves Softmax](notes/attention-routing-kernels/summary.md) | Research | [Original](https://arxiv.org/abs/2612.06276) | `attention` `gpu-systems` `inference` `evaluation` | 4.5 |
+| [Agentic Geometric Perception](notes/agentic-geometric-perception/summary.md) | Research | [Original](https://arxiv.org/abs/2612.06322) | `agent-harness` `tools` `verification` `evaluation` | 4.5 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
