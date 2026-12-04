@@ -2,7 +2,7 @@
 name: harness-audit
 description: Audit repository instructions, rules, skills and agent-facing documentation; replace redundant guidance with verified executable constraints and use isolated, blinded ablations to decide which optional context to retain, compress or retire. Use when instructions accumulate, agent failures recur, context costs rise, or harness changes need evidence. Do not equate low retrieval frequency with low value.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Harness Audit
@@ -38,6 +38,12 @@ For each enforceable claim, locate the actual enforcement boundary. Prefer exist
 Examples: schema validation for input structure; dependency lint for module boundaries; contract tests for compatibility. A prose rule that says to handle all errors cannot automatically be replaced by a single test. Retain residual guidance where mechanical coverage is incomplete.
 
 Prepare separate immutable candidate revisions. Do not remove prose before its replacement passes the relevant checks. Use the same independent acceptance oracle for all trial arms; treatment-specific checks can provide feedback but cannot redefine success. Never disable existing mandatory enforcement in the baseline.
+
+### Prevent repeated mistake classes
+
+Use authorized review comments, reverts, failed checks and task traces to group recurring mistakes by root cause. Two independent occurrences are a useful screening signal, not a threshold for ignoring a single serious defect. For each class, try the simplest effective structural fix first: remove ambiguous ownership or redundant APIs; constrain invalid states through types and interfaces; enforce remaining detectable violations via actionable lint/CI checks; test observable behavior; reserve prose for residual judgment. Do not redesign broadly without evidence and authorization.
+
+Demonstrate a check rejects a known failing historical case or faithful reproduction and accepts valid alternatives. For legacy debt, a ratchet may prevent new violations without unrelated cleanup; document its coverage. Record each class, evidence, chosen enforcement level, why stronger/simpler alternatives were unsuitable, coverage and approved exception expiry. Keep the existing claim ledger as the mapping from rules to enforcement rather than duplicating root instructions.
 
 ## 4. Pre-register evaluation
 
@@ -107,3 +113,7 @@ Produce a concise Markdown report plus machine-readable run records if practical
 Obtain approval before promoting irreversible or broad changes. Preserve recoverable originals in version history, run regression/CI checks on the final combined candidate, and use a reviewable PR if requested. Roll back regressions without deleting diagnostic evidence. Never claim an audit was executed when only the protocol was drafted.
 
 Recurring failures should become executable checks when feasible; when not feasible, justify concise guidance and test its effect. Apply the same lifecycle to KB, strategy and skill assets, while preserving factual provenance and rare-event coverage.
+
+## Related upstream source and license
+
+The user-supplied pruning prompt is highly similar to Lauren Tan (poteto)'s [no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md); the prompt's exact original attribution is not established. The repeated-mistake workflow is adapted from [correct](https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md). Copyright (c) 2026 Lauren Tan; [MIT license](../../../pstack/LICENSE) and [reviewed source record](../../../pstack/source.md). The existing factorial design, uncertainty-aware pruning and protected content rules remain independent extensions.
