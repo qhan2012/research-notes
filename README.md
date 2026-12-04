@@ -39,9 +39,18 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [TrajectoryStore: Agent data has a new form](notes/trajectory-store/summary.md) | Engineering | [Original](https://www.judgmentlabs.ai/blogs/trajectorystore) | `observability` `agent-harness` `memory` `context-engineering` `evaluation` | 4.5 |
 | [A Visual Guide to Agent Harnesses](notes/visual-guide-agent-harnesses/summary.md) | Engineering | [Original](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) | `agent-harness` `agent-runtime` `memory` `skills` `context-engineering` | 4.5 |
 | [大bench时代生存指南](notes/benchmark-from-agent-trajectories/summary.md) | Engineering | [Original](https://x.com/jameszhu1102/status/2126350662892138733) | `evaluation` `rsi` `verification` `agent-harness` `observability` | 4.5 |
+| [Dream-RSI: Recursive Self-Improvement through Evolving Worlds](notes/dream-rsi/summary.md) | Research | [Original](https://arxiv.org/abs/2609.14858v2) | `rsi` `strategy` `agent-harness` `evaluation` | 5.0 |
+| [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](notes/regularized-rsi/summary.md) | Research | [Original](https://arxiv.org/abs/2609.24972v1) | `rsi` `agent-harness` `evaluation` `strategy` `verification` | 5.0 |
+| [Harness²: Recursive Agent Harnessing for an Open World](notes/harness-squared/summary.md) | Research | [Original](https://arxiv.org/abs/2610.14224v1) | `rsi` `agent-harness` `strategy` `memory` `evaluation` | 4.5 |
+| [Self-Improvement Memory Enables Continual Recursive Self-Improvement](notes/self-improvement-memory/summary.md) | Research | [Original](https://arxiv.org/abs/2611.18856v1) | `rsi` `memory` `agent-harness` `strategy` `evaluation` | 5.0 |
+| [GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance](notes/guard-rsi/summary.md) | Research | [Original](https://arxiv.org/abs/2611.23476v1) | `rsi` `evaluation` `verification` `agent-harness` `strategy` | 5.0 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 
 Ratings are editorial assessments of overall reading/reference value, on a 0.5–5.0 scale in 0.5 increments (5.0 = exceptional reference). They consider technical substance, evidence quality, originality and reusable insights, not popularity or relevance to any single project. See each summary for the rationale and [AGENTS.md](AGENTS.md) for the rubric.
 
 Full third-party originals are archived only when redistribution rights permit it; otherwise source records link to the originals.
+
+## Research topics
+
+- [Harness-level RSI: five complementary research directions](notes/topics/harness-level-rsi.md) — reading map, architecture synthesis and staged experiments.
