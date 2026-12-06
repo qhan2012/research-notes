@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [HarnessTax: How Much Does the Harness Matter for Coding Agents?](notes/harnesstax/summary.md) | Research | [Original](https://arxiv.org/abs/2612.05657v1) | `agent-harness` `evaluation` `multi-agent` `context-engineering` `rsi` | 4.5 |
 | [Harness Engineering: How to Build AI Agent Teams That Actually Work](notes/multi-agent-team-harness/summary.md) | Engineering | [Original](https://x.com/i/article/2129200852183207937) | `multi-agent` `agent-harness` `orchestration` `verification` `context-engineering` | 4.0 |
 | [Is trajectory search all you need for agent memory?](notes/letta-trajectory-search-vs-dreaming/summary.md) | Research blog | [Original](https://www.letta.com/blog/is-search-all-you-need/) | `memory` `evaluation` `context-engineering` `agent-harness` | 4.5 |
 | [How the Claude Code team does code review](notes/claude-code-review/summary.md) | Engineering | [Original](https://claude.dev/blog/solving-code-review-at-anthropic/) | `verification` `evaluation` `agent-harness` | 4.5 |
