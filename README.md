@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [Copanion: Towards a Trustworthy Autonomous Research Agent](notes/copanion/summary.md) | Research | [Original](https://arxiv.org/abs/2612.04936v1) | `agent-harness` `rsi` `evaluation` `verification` `human-ai` | 4.5 |
 | [How we built our RL task factory](notes/rl-task-factory/summary.md) | Engineering | [Original](https://x.com/i/article/2129815377148608512) | `evaluation` `verification` `agent-harness` `learning` `rsi` | 4.5 |
 | [Anatomy of an AI Software Factory](notes/ai-software-factory/summary.md) | Engineering | [Original](https://x.com/i/article/2129588860137230336) | `agent-harness` `multi-agent` `orchestration` `verification` `evaluation` | 4.0 |
 | [Rethinking the Inference Engine](notes/rethinking-inference-engine/summary.md) | Insight | [Original](https://x.com/i/article/2129510857092599808) | `inference` `gpu-systems` `agent-harness` `rsi` `evaluation` | 4.0 |
