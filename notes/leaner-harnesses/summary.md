@@ -71,6 +71,8 @@ tags:
 
 相关笔记：[Freehand](../freehand/summary.md) · [HarnessTax](../harnesstax/summary.md) · [GEPA](../gepa/summary.md) · [Copanion](../copanion/summary.md)。
 
+相关案例：[Unhobbling agent harnesses](../unhobbling-agent-harnesses/summary.md) 提供客服任务消融结果及 Groove 单 iteration A/B 建议。
+
 ## Rating rationale
 
 4.5/5：将多个方向组织成清晰的工程决策问题，主动保留小样本、混杂因素与模型差异等边界，适合作为综合阅读入口。新意主要在综合分析；没有提供新的端到端实验证明，也不能替代所引论文的详细审阅。
