@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [Good writing, with or without an agent](notes/good-writing-with-agents/summary.md) | Insight | [Original](https://x.com/i/article/2130096228415455232) | `human-ai` `technical-writing` `verification` | 4.0 |
 | [From Classical RL to Frontier LLMs](notes/rl-systems-2026/summary.md) | Technical Talk | [Original](https://rlhfbook.com/teach/rl-systems-2026/) | `learning` `gpu-systems` `inference` `evaluation` | 4.5 |
 | [Stronger Models, Leaner Harnesses: What Should We Still Control?](notes/leaner-harnesses/summary.md) | Insight | [Original](https://x.com/i/article/2130103145044856833) | `agent-harness` `evaluation` `context-engineering` `rsi` `strategy` | 4.5 |
 | [Copanion: Towards a Trustworthy Autonomous Research Agent](notes/copanion/summary.md) | Research | [Original](https://arxiv.org/abs/2612.04936v1) | `agent-harness` `rsi` `evaluation` `verification` `human-ai` | 4.5 |
