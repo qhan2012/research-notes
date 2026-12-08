@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [BugFixAgent: Verification, Curated Knowledge, and Repository Rules](notes/bugfixagent/summary.md) | Engineering | [Original](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale) | `agent-harness` `verification` `memory` `evaluation` `rsi` | 4.5 |
 | [Unhobbling agent harnesses](notes/unhobbling-agent-harnesses/summary.md) | Engineering | [Original](https://claude.dev/blog/unhobbling-agent-harnesses/) | `agent-harness` `evaluation` `verification` `context-engineering` `multi-agent` | 4.5 |
 | [Good writing, with or without an agent](notes/good-writing-with-agents/summary.md) | Insight | [Original](https://x.com/i/article/2130096228415455232) | `human-ai` `technical-writing` `verification` | 4.0 |
 | [From Classical RL to Frontier LLMs](notes/rl-systems-2026/summary.md) | Technical Talk | [Original](https://rlhfbook.com/teach/rl-systems-2026/) | `learning` `gpu-systems` `inference` `evaluation` | 4.5 |
