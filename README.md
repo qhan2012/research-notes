@@ -8,6 +8,9 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [Building a bug-fixing agent that proves its patches and gets better as it learns](notes/bugfixagent/summary.md) | Engineering | [Original](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale) | `verification` `security` `memory` `agent-harness` `rsi` | 4.0 |
+| [Mantis: open-source bug finding-and-fixing harness](notes/mantis/summary.md) | Engineering | [Original](https://github.com/google/mantis) | `security` `agent-harness` `skills` `verification` `multi-agent` | 4.0 |
+| [Changing the game: Using agentic AI to secure infrastructure code](notes/agentic-presubmit-security-scanning/summary.md) | Engineering | [Original](https://cloud.google.com/blog/topics/systems/using-ai-agents-to-secure-google-infrastructure) | `security` `verification` `multi-agent` `agent-harness` | 3.5 |
 | [Unhobbling agent harnesses](notes/unhobbling-agent-harnesses/summary.md) | Engineering | [Original](https://claude.dev/blog/unhobbling-agent-harnesses/) | `agent-harness` `evaluation` `verification` `context-engineering` `multi-agent` | 4.5 |
 | [Good writing, with or without an agent](notes/good-writing-with-agents/summary.md) | Insight | [Original](https://x.com/i/article/2130096228415455232) | `human-ai` `technical-writing` `verification` | 4.0 |
 | [From Classical RL to Frontier LLMs](notes/rl-systems-2026/summary.md) | Technical Talk | [Original](https://rlhfbook.com/teach/rl-systems-2026/) | `learning` `gpu-systems` `inference` `evaluation` | 4.5 |
