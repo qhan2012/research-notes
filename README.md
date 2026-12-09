@@ -8,6 +8,8 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [Our PRs doubled every 45 days](notes/prs-doubled-every-45-days/summary.md) | Engineering | [Original](https://claude.dev/blog/our-prs-doubled-every-45-days/) | `verification` `evaluation` `human-ai` `observability` | 4.0 |
+| [Workload Authorization Grant (WAG)](notes/workload-authorization-grant/summary.md) | Standard | [Original](https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/) | `security` `agent-runtime` `tools` | 3.5 |
 | [Building a bug-fixing agent that proves its patches and gets better as it learns](notes/bugfixagent/summary.md) | Engineering | [Original](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale) | `verification` `security` `memory` `agent-harness` `rsi` | 4.0 |
 | [Mantis: open-source bug finding-and-fixing harness](notes/mantis/summary.md) | Engineering | [Original](https://github.com/google/mantis) | `security` `agent-harness` `skills` `verification` `multi-agent` | 4.0 |
 | [Changing the game: Using agentic AI to secure infrastructure code](notes/agentic-presubmit-security-scanning/summary.md) | Engineering | [Original](https://cloud.google.com/blog/topics/systems/using-ai-agents-to-secure-google-infrastructure) | `security` `verification` `multi-agent` `agent-harness` | 3.5 |
