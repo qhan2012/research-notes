@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [The new set of problems for engineers to solve](notes/multiagent-engineering-problems/summary.md) | Insight | [Original](https://x.com/i/article/2114537761030230016) | `multi-agent` `agent-runtime` `security` `observability` `memory` | 4.0 |
 | [Our PRs doubled every 45 days](notes/prs-doubled-every-45-days/summary.md) | Engineering | [Original](https://claude.dev/blog/our-prs-doubled-every-45-days/) | `verification` `evaluation` `human-ai` `observability` | 4.0 |
 | [Workload Authorization Grant (WAG)](notes/workload-authorization-grant/summary.md) | Standard | [Original](https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/) | `security` `agent-runtime` `tools` | 3.5 |
 | [Building a bug-fixing agent that proves its patches and gets better as it learns](notes/bugfixagent/summary.md) | Engineering | [Original](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale) | `verification` `security` `memory` `agent-harness` `rsi` | 4.0 |
