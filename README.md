@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [Harness, Loop and Graph: The Three Layers Every AI Agent Runs On](notes/harness-loop-graph/summary.md) | Insight | [Original](https://x.com/i/article/2129790390777548800) | `agent-harness` `orchestration` `evaluation` `verification` `rsi` | 4.0 |
 | [The new set of problems for engineers to solve](notes/multiagent-engineering-problems/summary.md) | Insight | [Original](https://x.com/i/article/2114537761030230016) | `multi-agent` `agent-runtime` `security` `observability` `memory` | 4.0 |
 | [Our PRs doubled every 45 days](notes/prs-doubled-every-45-days/summary.md) | Engineering | [Original](https://claude.dev/blog/our-prs-doubled-every-45-days/) | `verification` `evaluation` `human-ai` `observability` | 4.0 |
 | [Workload Authorization Grant (WAG)](notes/workload-authorization-grant/summary.md) | Standard | [Original](https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/) | `security` `agent-runtime` `tools` | 3.5 |
