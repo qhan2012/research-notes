@@ -88,3 +88,7 @@ Full third-party originals are archived only when redistribution rights permit i
 ## Research topics
 
 - [Harness-level RSI: five complementary research directions](notes/topics/harness-level-rsi.md) — reading map, architecture synthesis and staged experiments.
+
+## Practice roadmaps
+
+- [Agent Eval 项目实践路线：从 Groove KB A/B 到持续回归](plans/agent-eval-project-roadmap.md) — original design synthesis: phases, deliverables, acceptance criteria, and corrections to the user-provided 12-project checklist; not an article rating or implemented system.
