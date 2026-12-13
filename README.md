@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [A Harness Isn't a Wrapper. It's an Experimental Science.](notes/harness-experimental-science/summary.md) | Engineering | [Original](https://x.com/i/article/2131699398119673856) | `agent-harness` `evaluation` `tools` `observability` | 4.0 |
 | [Enterprise Agent Observability: How to Debug, Trace and Audit Autonomous AI Systems in Production](notes/enterprise-agent-observability/summary.md) | Insight | [Original](https://x.com/i/article/2131597775909650433) | `observability` `agent-runtime` `evaluation` `security` `multi-agent` | 4.0 |
 | [The Proactive Agent Platform](notes/proactive-agent-platform/summary.md) | Insight | [Original](https://x.com/i/article/2131787560892461056) | `agent-runtime` `orchestration` `human-ai` `evaluation` `product-strategy` | 4.0 |
 | [Harness, Loop and Graph: The Three Layers Every AI Agent Runs On](notes/harness-loop-graph/summary.md) | Insight | [Original](https://x.com/i/article/2129790390777548800) | `agent-harness` `orchestration` `evaluation` `verification` `rsi` | 4.0 |
