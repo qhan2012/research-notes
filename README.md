@@ -8,6 +8,10 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [AI Agents That Matter](notes/ai-agents-that-matter/summary.md) | Research | [Original](https://arxiv.org/abs/2407.01502) | `evaluation` `agent-harness` `verification` | 4.5 |
+| [Defeating Nondeterminism in LLM Inference](notes/defeating-nondeterminism-inference/summary.md) | Engineering | [Original](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) | `inference` `gpu-systems` `evaluation` `learning` | 4.5 |
+| [τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment](notes/tau2-bench/summary.md) | Research | [Original](https://arxiv.org/abs/2506.07982) | `evaluation` `human-ai` `tools` `agent-harness` | 4.5 |
+| [Non-Determinism of “Deterministic” LLM Settings](notes/nondeterminism-deterministic-llm-settings/summary.md) | Research | [Original](https://arxiv.org/abs/2408.04667) | `evaluation` `inference` `verification` | 4.0 |
 | [A Harness Isn't a Wrapper. It's an Experimental Science.](notes/harness-experimental-science/summary.md) | Engineering | [Original](https://x.com/i/article/2131699398119673856) | `agent-harness` `evaluation` `tools` `observability` | 4.0 |
 | [Enterprise Agent Observability: How to Debug, Trace and Audit Autonomous AI Systems in Production](notes/enterprise-agent-observability/summary.md) | Insight | [Original](https://x.com/i/article/2131597775909650433) | `observability` `agent-runtime` `evaluation` `security` `multi-agent` | 4.0 |
 | [The Proactive Agent Platform](notes/proactive-agent-platform/summary.md) | Insight | [Original](https://x.com/i/article/2131787560892461056) | `agent-runtime` `orchestration` `human-ai` `evaluation` `product-strategy` | 4.0 |
