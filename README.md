@@ -65,7 +65,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Assessing Judging Bias in Large Reasoning Models: An Empirical Study](notes/reasoning-model-judge-bias/summary.md) | Research | [Original](https://arxiv.org/abs/2504.09946v2) | `judge-bias` `evaluation` `verification` `rsi` | 4.5 |
 | [Treat Bias as Noise: Training Bias-Robust LLM Reasoning via Reinforcement Learning](notes/treat-bias-as-noise/summary.md) | Research | [Original](https://openreview.net/forum?id=jPnZFyHo4X) | `judge-bias` `evaluation` `verification` `rsi` `learning` | 4.5 |
 | [Beyond 1M+ Tokens: New Ways to Evaluate Long-Horizon Agents](notes/agentic-evaluation/summary.md) | Engineering | [Original](https://www.judgmentlabs.ai/blogs/evaluating-long-horizon-agents) | `evaluation` `observability` `agent-harness` `verification` `context-engineering` | 5.0 |
-| [Freehand: The Bitter Lesson Comes to Agent Harnesses](notes/freehand/summary.md) | Research | [Original](https://arxiv.org/abs/2612.02442v1) | `agent-harness` `rsi` `memory` `strategy` `evaluation` | 5.0 |
+| [Freehand: The Bitter Lesson Comes to Agent Harnesses](notes/freehand/summary.md) | Research | [Original](https://arxiv.org/abs/2612.02442v2) | `agent-harness` `rsi` `memory` `strategy` `evaluation` | 5.0 |
 | [TrajectoryStore: Agent data has a new form](notes/trajectory-store/summary.md) | Engineering | [Original](https://www.judgmentlabs.ai/blogs/trajectorystore) | `observability` `agent-harness` `memory` `context-engineering` `evaluation` | 4.5 |
 | [A Visual Guide to Agent Harnesses](notes/visual-guide-agent-harnesses/summary.md) | Engineering | [Original](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) | `agent-harness` `agent-runtime` `memory` `skills` `context-engineering` | 4.5 |
 | [大bench时代生存指南](notes/benchmark-from-agent-trajectories/summary.md) | Engineering | [Original](https://x.com/jameszhu1102/status/2126350662892138733) | `evaluation` `rsi` `verification` `agent-harness` `observability` | 4.5 |
@@ -95,6 +95,8 @@ Ratings are editorial assessments of overall reading/reference value, on a 0.5�
 Full third-party originals are archived only when redistribution rights permit it; otherwise source records link to the originals.
 
 ## Research topics
+
+- [Agent Eval / Testing / Quality：Study & Paper List](notes/topics/agent-eval-testing-quality.md) — six-topic study map, shortest reading path, and practical milestones from collected papers and articles.
 
 - [Anthropic Agent Engineering 阅读地图](notes/topics/anthropic-agent-engineering.md) — curated reading order and Groove experiments; original synthesis, not an official curriculum.
 

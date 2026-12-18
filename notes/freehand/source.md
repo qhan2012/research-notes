@@ -1,16 +1,19 @@
 # Source: Freehand: The Bitter Lesson Comes to Agent Harnesses
 
-- **Authors:** Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo
+- **Authors:** Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Zhaoxin Luo, Ji Li, Rao Fu, Carlos Castro, Shengyu Fu, Bohan Zhuang, Jihua Zhu, Chong Luo
 - **Affiliations:** Xi'an Jiaotong University, Zhejiang University, Fudan University, Microsoft Research
 - **Published:** 2026-12-01 (arXiv v1)
-- **Canonical URL:** https://arxiv.org/abs/2612.02442v1
-- **PDF:** https://arxiv.org/pdf/2612.02442v1
+- **Canonical URL:** https://arxiv.org/abs/2612.02442v2
+- **PDF:** https://arxiv.org/pdf/2612.02442v2
 - **Project:** https://microsoft.github.io/FreeHand/
 - **Code (linked by authors):** https://github.com/microsoft/FreeHand
-- **Accessed:** 2026-12-02
+- **Revised:** 2026-12-09 (arXiv v2)
+- **Accessed:** 2026-12-18
 - **Archive status:** Link-only; no full-text or figure redistribution.
 
-Reviewed original arXiv PDF and metadata, including Sections 1–5, conclusion and relevant appendices B, E, F, G, H. Inspected rendered PDF pages 7, 10, 22, 28 (Figure 3, Figure 5, Tables 6, 7, 12 and interaction-test discussion). All model names and numbers are paper-reported, not current service specifications. No independent source-code audit or replication. This is an arXiv preprint; peer-review status not established.
+Current review: [arXiv v2 HTML](https://arxiv.org/html/2612.02442v2), especially Sections 3–5 and Appendices B, C, E, G, H, I. Updated cost figures and table references; distinguished aggregate cost reduction from the average of per-setting reductions. Removed the old v1 aggregate table instead of mixing it with v2 accounting. Prior v1 review remains in Git history.
+
+Current implementation reference: [README pinned to 3a712af82a5a](https://github.com/microsoft/FreeHand/blob/3a712af82a5a0f3f7097563b7dceae0489e2ed9e/README.md), accessed 2026-12-18. README review only, not an independent code audit. Current CLI behavior is separate from the paper's benchmark configuration. Model names, prices, and results are paper-reported, not verified current service specifications. No replication; peer-review status not established.
 
 ## Supplementary source: Harness Engineering: How to Fix Your Agent Without Changing the Model
 

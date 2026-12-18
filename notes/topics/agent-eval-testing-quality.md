@@ -1,0 +1,105 @@
+# Agent Eval / Testing / Quality：Study & Paper List
+
+更新：2026-12-18。基于本仓库已收录材料整理；这是我们的学习导航，不是新论文、完整领域综述或已实施系统。每条提供本地笔记与原文入口；版本、评级和证据限制以对应笔记为准。研究论文、工程文章与经验清单分别标注，不把经验案例当作受控实验。
+
+## 先区分三个问题
+
+| 方向 | 要回答什么 | 典型证据 |
+| --- | --- | --- |
+| Eval | 在指定任务分布和预算下，哪个系统更好？ | 可重复任务、grader、配对比较与不确定性 |
+| Testing / Verification | 这次变更是否满足约束、修复问题且没有破坏已有行为？ | 单元、属性、差分、集成、E2E 与环境状态检查 |
+| Quality | 真实使用是否持续可靠、成本可接受、失败可处理？ | 离线回归、线上结果、可观测性、人工复核与事故反馈 |
+
+表中的区分是本仓库的组织方式。三者互补：trace 能帮助定位故障，但不是成功证明；测试通过只覆盖已检查条件；benchmark 得分不能代替生产效果。
+
+## 最短阅读路径：先读这六篇
+
+1. [Demystifying evals](../demystifying-evals-for-ai-agents/summary.md)：建立 task、trial、grader、outcome 的共同语言。
+2. [AI Agents That Matter](../ai-agents-that-matter/summary.md)：把成本、简单基线和泛化加入实验。
+3. [Claude Code verification](../claude-code-verification/summary.md)：明确可执行验收和证据边界。
+4. [Infrastructure noise](../infrastructure-noise-agent-evals/summary.md)：先确认环境差异没有淹没真实收益。
+5. [CALM](../calm-judge-bias/summary.md)：检查 judge 是否会被无关变化误导。
+6. [Memory evolution failure modes](../memory-evolution-failure-modes/summary.md)：逐题分析修复、回归和不修改时的波动。
+
+建议每读一篇，就给自己的评测方案补一项可检查的要求；不用先读完全部材料才开始做最小实验。
+
+## 1. 评测基础与 benchmark 审查
+
+目标：知道自己究竟在测模型、harness、协作能力还是整个产品。
+
+| 阅读材料 | 类型 | 阅读问题 |
+| --- | --- | --- |
+| [Demystifying evals for AI agents](../demystifying-evals-for-ai-agents/summary.md) · [原文](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | Engineering | 任务、尝试、轨迹与真实结果如何分离？pass@k 和 pass^k 分别回答什么？ |
+| [A Survey on Evaluation of LLM-based Agents](../survey-llm-agent-evaluation/summary.md) · [原文](https://arxiv.org/abs/2503.16416v2) | Research | 如何从能力、领域、环境和评测粒度组织文献？ |
+| [Lessons from 12 Evals: Where They Break and What to Measure Instead](../public-evals/summary.md) · [原文](https://eugeneyan.com/writing/public-evals) | Engineering | 任务规格、grader、环境和参考解各可能如何失效？ |
+| [AI Agents That Matter](../ai-agents-that-matter/summary.md) · [原文](https://arxiv.org/abs/2407.01502) | Research | 高分是否只是更多重试、更大预算或较弱的泛化要求？ |
+| [τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment](../tau2-bench/summary.md) · [原文](https://arxiv.org/abs/2506.07982) | Research | 多人共同改变环境时，如何区分推理和协作障碍？ |
+## 2. Testing、验证器与回归门槛
+
+目标：给产物建立可信的外部验收，并检查验收规则本身。
+
+| 阅读材料 | 类型 | 阅读问题 |
+| --- | --- | --- |
+| [How the Claude Code team thinks about verification](../claude-code-verification/summary.md) · [原文](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/) | Engineering | E2E、property、differential testing 如何组合？规则和候选版本如何隔离？ |
+| [Building a bug-fixing agent that proves its patches and gets better as it learns](../bugfixagent/summary.md) · [原文](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale) | Engineering | 新测试是否真的捕捉原 bug？如何检查修复前失败、修复后通过？ |
+| [Writing effective tools for agents — with agents](../writing-tools-for-agents/summary.md) · [原文](https://www.anthropic.com/research/writing-tools-for-agents) | Engineering | 如何测试工具契约和结果质量，同时允许合理的替代调用路径？ |
+## 3. 实验可信度：A/B、噪声与成本
+
+目标：区分候选修改的收益与预算、服务或运行环境带来的变化。
+
+| 阅读材料 | 类型 | 阅读问题 |
+| --- | --- | --- |
+| [Quantifying infrastructure noise in agentic coding evals](../infrastructure-noise-agent-evals/summary.md) · [原文](https://www.anthropic.com/research/infrastructure-noise) | Engineering | CPU、内存保障量/上限与超时是否一致？ |
+| [Non-Determinism of “Deterministic” LLM Settings](../nondeterminism-deterministic-llm-settings/summary.md) · [原文](https://arxiv.org/abs/2408.04667) | Research | 输出一致、行动一致和结果正确是否被混为一谈？ |
+| [Defeating Nondeterminism in LLM Inference](../defeating-nondeterminism-inference/summary.md) · [原文](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) | Engineering | 动态 batching 和浮点计算怎样改变单请求输出？ |
+| [HarnessTax: How Much Does the Harness Matter for Coding Agents?](../harnesstax/summary.md) · [原文](https://arxiv.org/abs/2612.05657v1) | Research | 如何比较成本与效果？不显著为什么不等于等效？ |
+| [Freehand: The Bitter Lesson Comes to Agent Harnesses](../freehand/summary.md) · [原文](https://arxiv.org/abs/2612.02442v2) | Research | 哪些外部预设帮助或限制模型？如何隔离组件及交互贡献？ |
+## 4. Judge 校准与质量判定
+
+目标：把裁判当作需要测试的组件，不把模型共识当作真值。
+
+| 阅读材料 | 类型 | 阅读问题 |
+| --- | --- | --- |
+| [Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge](../calm-judge-bias/summary.md) · [原文](https://arxiv.org/abs/2410.02736v2) | Research | 顺序、长度、身份等扰动是否改变判断？稳定错误如何被识别？ |
+| [Assessing Judging Bias in Large Reasoning Models: An Empirical Study](../reasoning-model-judge-bias/summary.md) · [原文](https://arxiv.org/abs/2504.09946v2) | Research | 更多推理是否真的改善当前领域的判断？如何验证缓解方法？ |
+## 5. 从轨迹到持续改进
+
+目标：把实际失败转成回归案例，再证明修改可以泛化。
+
+| 阅读材料 | 类型 | 阅读问题 |
+| --- | --- | --- |
+| [TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces](../tracedance/summary.md) · [原文](https://arxiv.org/abs/2609.33295) | Research | 如何从日志构建决策点测试？为什么下一轮续写不等于真实执行？ |
+| [How we do agent evals at Together AI](../together-ai-agent-evals/summary.md) · [原文](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai) | Engineering | 如何用真实任务比较文档、工具和 Skill，并从成功轨迹发现绕路？ |
+| [Automating eval design and hillclimbing with Claude](../automating-eval-design-and-hillclimbing/summary.md) · [原文](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) | Engineering | 如何约束修改、回滚候选，并防止反复选择污染保留集？ |
+| [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](../memory-evolution-failure-modes/summary.md) · [原文](https://arxiv.org/abs/2611.39847) | Research | 平均分上涨是否掩盖已通过任务的退化？怎样建立 unchanged-system 对照？ |
+## 6. 线上质量与可观测性
+
+目标：将版本、行为、实际状态变化、用户结果和成本关联起来。
+
+| 阅读材料 | 类型 | 阅读问题 |
+| --- | --- | --- |
+| [Enterprise Agent Observability: How to Debug, Trace and Audit Autonomous AI Systems in Production](../enterprise-agent-observability/summary.md) · [原文](https://x.com/i/article/2131597775909650433) | Insight | 如何处理外部写操作 unknown、重复执行和跨 agent 关联？（经验设计清单，非效果实验。） |
+## 对应的实践作业
+
+以下为我们的学习作业，不是上述论文已经验证的统一方案；具体实施见 [Agent Eval 项目实践路线](../../plans/agent-eval-project-roadmap.md)。
+
+| 阶段 | 交付物 | 完成标准 |
+| --- | --- | --- |
+| 任务与 oracle | 小型真实任务集、正反例、数据划分、grader 测试 | 已知正确与错误样本可复核；开发与最终测试分离 |
+| 可重跑环境 | iteration snapshot、环境 manifest、独立副作用空间 | 两个分支从同一起点执行，不共享可变状态 |
+| A/A 与 A/B | 旧版本重复对照、候选配对报告 | 报告噪声、逐题成败转换、成本和不确定性 |
+| Judge 校准 | 人工核验样本与扰动集 | 分开报告正确性、稳定性、误接收及误拒绝 |
+| 版本晋升 | 完整 loop + 未参与调优的任务 | 接受、拒绝、证据不足三种结果；检查负迁移 |
+| 持续质量 | CI 回归 + 线上质量反馈 | 关联版本和结果；shadow 不执行真实写副作用，canary 才承接受控真实流量 |
+
+对 Groove 的 KB 更新，可先做“决策点续写预筛 → 可执行 iteration A/B → 完整 loop / holdout”。第一层可选，不能代替后两层；快测通过不等于版本已更好。
+
+## 仍需补充的专题
+
+当前清单对以下方面覆盖不足：专门的 prompt-injection / 工具投毒评测、生产线上实验统计、状态化故障注入、专业领域 oracle 构建。这里只标记学习缺口，不自动加入未经阅读的新文献。安全质量应作为独立维度，不能由平均任务成功率代替。
+
+## 如何维护
+
+新增材料先进入普通 notes 条目，保留原文、版本和局限，再按它回答的问题加入本页。每个主题优先保留基础方法与有独立证据的增量；同一文章可以跨主题，但不为凑数量重复列出。排名与阅读顺序是编辑判断，不代表方法效果排名。
+
+相关：[Anthropic Agent Engineering 阅读地图](anthropic-agent-engineering.md) · [Harness-level RSI](harness-level-rsi.md)。

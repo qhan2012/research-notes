@@ -11,9 +11,9 @@ tags:
 # Freehand: The Bitter Lesson Comes to Agent Harnesses
 
 **Authors:** Zezi Zeng, Yuke Zhao, Muzhao Tian et al.  
-**Published:** 2026-12-01 (arXiv v1)  
+**Published:** 2026-12-01；updated 2026-12-09 (arXiv v2)  
 **Type:** Research  
-**Source:** [arXiv v1](https://arxiv.org/abs/2612.02442v1) · [PDF](https://arxiv.org/pdf/2612.02442v1) · [Project](https://microsoft.github.io/FreeHand/) · [Source record](source.md)
+**Source:** [arXiv v2](https://arxiv.org/abs/2612.02442v2) · [PDF](https://arxiv.org/pdf/2612.02442v2) · [Project](https://microsoft.github.io/FreeHand/) · [Source record](source.md)
 
 ## TL;DR
 
@@ -42,19 +42,11 @@ Freehand 将策略、操作方式和工作上下文的选择权交给模型。�
 
 五个基准：Terminal-Bench 4 (63 tasks)、TB-Science (70)、Agents' Last Exam (105)、OSWorld 2.1 (108)、AutomationBench (600)。GPT-6-astra 与 Claude Opus 5.5 覆盖五项，Gemini 4 Carbon 额外测试 TB4；高 reasoning effort，共 11 个 frontier settings。191 轮包含主实验和消融，另有低阶模型对照。
 
-Figure 3 的十个设置等权平均：
+v2 的成本口径见 Appendix C；11 个设置的汇总见 Appendix G.2 / Table 10：平均得分提升 +5.1 pp，聚合平均每任务成本降低 **45.4%**；逐设置降幅等权平均为 **42.9%**。这两个统计量不能混用，旧笔记的 49.2% 不再作为当前结果。
 
-| Harness | Score | Cost / task | Normalized net runtime |
-| --- | ---: | ---: | ---: |
-| Freehand | 63.2% | $3.23 | 31.7 min |
-| First-party | 58.4% | $6.70 | 33.0 min |
-| Pi | 59.3% | $4.49 | 36.5 min |
-| OpenCode | 56.8% | $5.16 | 32.0 min |
-| DeepSeek Harness | 57.4% | $12.76 | 35.1 min |
+Appendix H / Tables 15–16 的同机同端点复测覆盖共同正常完成的 44 个任务。其他 harness 慢 17–62% 指逐设置相对时间比值的平均，不是总体平均时间之比，也不是全部任务的端到端耗时。
 
-所有 11 个 frontier 设置相对原厂 Harness：平均 +5.1 pp，费用降低 49.2%；整体配对检验 p < 0.001（Appendix G）。历史 runtime 经归一化；Appendix H 的同机同端点复测仅覆盖共同正常完成的 44 个任务，非全部任务的真实端到端耗时。
-
-### 3. Crutch-to-Cage (Figure 5, Table 7, Appendix G.4)
+### 3. Crutch-to-Cage (Figure 5, Table 8, Appendix G.4)
 
 TB4，63 个任务、每组五轮；差值为 Freehand 减原厂 Harness：
 
@@ -67,17 +59,23 @@ TB4，63 个任务、每组五轮；差值为 Freehand 减原厂 Harness：
 | GPT-6-astra | 54.6% | 57.1% | +2.5 pp |
 | Claude Opus 5.5 | 54.9% | 61.9% | +7.0 pp |
 
-同家族交互检验比单独比较均值更重要：Claude 的 reversal +13.7 pp，95% CI [4.1, 23.5]；GPT-6 的 +8.3 pp，95% CI [-1.6, 18.1]，sign-flip p=0.053；合并 +11.0 pp，95% CI [3.7, 18.6]，p<0.001。并非所有单项效果都独立显著。
+同家族交互检验比单独比较均值更重要：Claude 的 reversal +13.7 pp，95% CI [4.1, 23.5]；GPT-6 的 +8.3 pp，95% CI [-1.6, 18.1]，sign-flip p≈0.05（正文 0.053、Table 14 为 0.052）；合并 +11.0 pp，95% CI [3.7, 18.6]，p<0.001。并非所有单项效果都独立显著。
 
-### 4. Ablations and behavioral evidence (Tables 6, 8, 12)
+### 4. Ablations and behavioral evidence (Tables 7, 9, 13)
 
 | Variant (GPT-6-astra) | TB4 score / cost | ALE score / cost |
 | --- | --- | --- |
-| Freehand | 57.1% / $3.12 | 67.5% / $1.92 |
-| Fixed compaction instead of self-management | 56.8% / $3.35 | 67.7% / $2.28 |
-| Add Codex prompt + tools | 54.6% / $4.78 | 63.7% / $3.23 |
+| Freehand | 57.1% / $3.34 | 67.5% / $2.06 |
+| Fixed compaction instead of self-management | 56.8% / $3.52 | 67.7% / $2.43 |
+| Add Codex prompt + tools | 54.6% / $5.07 | 63.7% / $3.44 |
 
-自主管理主要显示费用收益；添加 prompt 与 tools 的费用变化显著，但准确率差异的统计证据较弱。Table 8 显示上下文编辑比例在短任务约 0.2%，在 TB-Science 约 59–64%，GUI 约 78–92%（含图片插入/删减）。不同任务的编辑需求不能直接解释为单纯的时长因果关系。
+自主管理主要显示费用收益；添加 prompt 与 tools 的费用变化显著，但准确率差异的统计证据较弱。Table 9 显示上下文编辑比例在短任务约 0.2%，在 TB-Science 约 59–64%，GUI 约 78–92%（含图片插入/删减）。不同任务的编辑需求不能直接解释为单纯的时长因果关系。
+
+### 5. Minimalist baselines and current implementation
+
+v2 Appendix I / Table 17 补充 Terminus-2 与 DeepSeek Harness Minimal。其意义是检验“减少组件”与“提供自主控制接口”的区别；并不能仅凭组件数量推断效果。
+
+[当前 README](https://github.com/microsoft/FreeHand/blob/3a712af82a5a0f3f7097563b7dceae0489e2ed9e/README.md)（2026-12-18 核对）明确：CLI 不自带 sandbox 或操作确认；自动压缩可选且默认关闭，但窗口装不下时仍有兜底摘要。这是当前实现状态，不应直接当作论文实验配置。实验复现必须固定代码版本和配置。
 
 ## Critical Analysis
 
