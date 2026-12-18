@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces](notes/tracedance/summary.md) | Research | [Original](https://arxiv.org/abs/2609.33295) | `evaluation` `observability` `agent-harness` `rsi` | 4.5 |
 | [AI Agents That Matter](notes/ai-agents-that-matter/summary.md) | Research | [Original](https://arxiv.org/abs/2407.01502) | `evaluation` `agent-harness` `verification` | 4.5 |
 | [Defeating Nondeterminism in LLM Inference](notes/defeating-nondeterminism-inference/summary.md) | Engineering | [Original](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) | `inference` `gpu-systems` `evaluation` `learning` | 4.5 |
 | [τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment](notes/tau2-bench/summary.md) | Research | [Original](https://arxiv.org/abs/2506.07982) | `evaluation` `human-ai` `tools` `agent-harness` | 4.5 |
