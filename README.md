@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [Testing for coding agents](notes/testing-for-coding-agents/summary.md) | Engineering | [Original](https://x.com/i/article/2133335290442067968) | `verification` `evaluation` `agent-harness` | 4.5 |
 | [Quantifying infrastructure noise in agentic coding evals](notes/infrastructure-noise-agent-evals/summary.md) | Engineering | [Original](https://www.anthropic.com/research/infrastructure-noise) | `evaluation` `agent-harness` `agent-runtime` | 4.5 |
 | [Writing effective tools for agents — with agents](notes/writing-tools-for-agents/summary.md) | Engineering | [Original](https://www.anthropic.com/research/writing-tools-for-agents) | `tools` `evaluation` `context-engineering` `agent-harness` | 4.5 |
 | [Effective context engineering for AI agents](notes/effective-context-engineering/summary.md) | Engineering | [Original](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) | `context-engineering` `memory` `tools` `agent-harness` | 4.5 |

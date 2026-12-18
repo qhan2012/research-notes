@@ -34,15 +34,18 @@
 | [Lessons from 12 Evals: Where They Break and What to Measure Instead](../public-evals/summary.md) · [原文](https://eugeneyan.com/writing/public-evals) | Engineering | 任务规格、grader、环境和参考解各可能如何失效？ |
 | [AI Agents That Matter](../ai-agents-that-matter/summary.md) · [原文](https://arxiv.org/abs/2407.01502) | Research | 高分是否只是更多重试、更大预算或较弱的泛化要求？ |
 | [τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment](../tau2-bench/summary.md) · [原文](https://arxiv.org/abs/2506.07982) | Research | 多人共同改变环境时，如何区分推理和协作障碍？ |
+
 ## 2. Testing、验证器与回归门槛
 
 目标：给产物建立可信的外部验收，并检查验收规则本身。
 
 | 阅读材料 | 类型 | 阅读问题 |
 | --- | --- | --- |
+| [Testing for coding agents](../testing-for-coding-agents/summary.md) · [原文](https://x.com/i/article/2133335290442067968) | Engineering | 如何选择 unit、integration、E2E、property-based 与形式化检查，并验证测试本身？ |
 | [How the Claude Code team thinks about verification](../claude-code-verification/summary.md) · [原文](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/) | Engineering | E2E、property、differential testing 如何组合？规则和候选版本如何隔离？ |
 | [Building a bug-fixing agent that proves its patches and gets better as it learns](../bugfixagent/summary.md) · [原文](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale) | Engineering | 新测试是否真的捕捉原 bug？如何检查修复前失败、修复后通过？ |
 | [Writing effective tools for agents — with agents](../writing-tools-for-agents/summary.md) · [原文](https://www.anthropic.com/research/writing-tools-for-agents) | Engineering | 如何测试工具契约和结果质量，同时允许合理的替代调用路径？ |
+
 ## 3. 实验可信度：A/B、噪声与成本
 
 目标：区分候选修改的收益与预算、服务或运行环境带来的变化。
@@ -54,6 +57,7 @@
 | [Defeating Nondeterminism in LLM Inference](../defeating-nondeterminism-inference/summary.md) · [原文](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) | Engineering | 动态 batching 和浮点计算怎样改变单请求输出？ |
 | [HarnessTax: How Much Does the Harness Matter for Coding Agents?](../harnesstax/summary.md) · [原文](https://arxiv.org/abs/2612.05657v1) | Research | 如何比较成本与效果？不显著为什么不等于等效？ |
 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](../freehand/summary.md) · [原文](https://arxiv.org/abs/2612.02442v2) | Research | 哪些外部预设帮助或限制模型？如何隔离组件及交互贡献？ |
+
 ## 4. Judge 校准与质量判定
 
 目标：把裁判当作需要测试的组件，不把模型共识当作真值。
@@ -62,6 +66,7 @@
 | --- | --- | --- |
 | [Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge](../calm-judge-bias/summary.md) · [原文](https://arxiv.org/abs/2410.02736v2) | Research | 顺序、长度、身份等扰动是否改变判断？稳定错误如何被识别？ |
 | [Assessing Judging Bias in Large Reasoning Models: An Empirical Study](../reasoning-model-judge-bias/summary.md) · [原文](https://arxiv.org/abs/2504.09946v2) | Research | 更多推理是否真的改善当前领域的判断？如何验证缓解方法？ |
+
 ## 5. 从轨迹到持续改进
 
 目标：把实际失败转成回归案例，再证明修改可以泛化。
@@ -72,6 +77,7 @@
 | [How we do agent evals at Together AI](../together-ai-agent-evals/summary.md) · [原文](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai) | Engineering | 如何用真实任务比较文档、工具和 Skill，并从成功轨迹发现绕路？ |
 | [Automating eval design and hillclimbing with Claude](../automating-eval-design-and-hillclimbing/summary.md) · [原文](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) | Engineering | 如何约束修改、回滚候选，并防止反复选择污染保留集？ |
 | [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](../memory-evolution-failure-modes/summary.md) · [原文](https://arxiv.org/abs/2611.39847) | Research | 平均分上涨是否掩盖已通过任务的退化？怎样建立 unchanged-system 对照？ |
+
 ## 6. 线上质量与可观测性
 
 目标：将版本、行为、实际状态变化、用户结果和成本关联起来。
@@ -79,6 +85,7 @@
 | 阅读材料 | 类型 | 阅读问题 |
 | --- | --- | --- |
 | [Enterprise Agent Observability: How to Debug, Trace and Audit Autonomous AI Systems in Production](../enterprise-agent-observability/summary.md) · [原文](https://x.com/i/article/2131597775909650433) | Insight | 如何处理外部写操作 unknown、重复执行和跨 agent 关联？（经验设计清单，非效果实验。） |
+
 ## 对应的实践作业
 
 以下为我们的学习作业，不是上述论文已经验证的统一方案；具体实施见 [Agent Eval 项目实践路线](../../plans/agent-eval-project-roadmap.md)。
