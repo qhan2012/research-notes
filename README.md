@@ -8,6 +8,10 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [Quantifying infrastructure noise in agentic coding evals](notes/infrastructure-noise-agent-evals/summary.md) | Engineering | [Original](https://www.anthropic.com/research/infrastructure-noise) | `evaluation` `agent-harness` `agent-runtime` | 4.5 |
+| [Writing effective tools for agents — with agents](notes/writing-tools-for-agents/summary.md) | Engineering | [Original](https://www.anthropic.com/research/writing-tools-for-agents) | `tools` `evaluation` `context-engineering` `agent-harness` | 4.5 |
+| [Effective context engineering for AI agents](notes/effective-context-engineering/summary.md) | Engineering | [Original](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) | `context-engineering` `memory` `tools` `agent-harness` | 4.5 |
+| [Code execution with MCP: Building more efficient agents](notes/code-execution-with-mcp/summary.md) | Engineering | [Original](https://www.anthropic.com/research/code-execution-with-mcp) | `tools` `context-engineering` `agent-runtime` `security` | 4.5 |
 | [TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces](notes/tracedance/summary.md) | Research | [Original](https://arxiv.org/abs/2609.33295) | `evaluation` `observability` `agent-harness` `rsi` | 4.5 |
 | [AI Agents That Matter](notes/ai-agents-that-matter/summary.md) | Research | [Original](https://arxiv.org/abs/2407.01502) | `evaluation` `agent-harness` `verification` | 4.5 |
 | [Defeating Nondeterminism in LLM Inference](notes/defeating-nondeterminism-inference/summary.md) | Engineering | [Original](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) | `inference` `gpu-systems` `evaluation` `learning` | 4.5 |
@@ -91,6 +95,8 @@ Ratings are editorial assessments of overall reading/reference value, on a 0.5�
 Full third-party originals are archived only when redistribution rights permit it; otherwise source records link to the originals.
 
 ## Research topics
+
+- [Anthropic Agent Engineering 阅读地图](notes/topics/anthropic-agent-engineering.md) — curated reading order and Groove experiments; original synthesis, not an official curriculum.
 
 - [Harness-level RSI: five complementary research directions](notes/topics/harness-level-rsi.md) — reading map, architecture synthesis and staged experiments.
 
