@@ -31,6 +31,7 @@
 | --- | --- | --- |
 | [Demystifying evals for AI agents](../demystifying-evals-for-ai-agents/summary.md) · [原文](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | Engineering | 任务、尝试、轨迹与真实结果如何分离？pass@k 和 pass^k 分别回答什么？ |
 | [A Survey on Evaluation of LLM-based Agents](../survey-llm-agent-evaluation/summary.md) · [原文](https://arxiv.org/abs/2503.16416v2) | Research | 如何从能力、领域、环境和评测粒度组织文献？ |
+| [Lies, Damned Lies, and AI Benchmarks](../benchmark-trace-auditing/summary.md) · [原文](https://hamel.dev/blog/posts/benchmarks/) | Engineering | 如何通过异常轨迹审查任务、grader 与结果汇总？抽查能证明什么、不能证明什么？ |
 | [Lessons from 12 Evals: Where They Break and What to Measure Instead](../public-evals/summary.md) · [原文](https://eugeneyan.com/writing/public-evals) | Engineering | 任务规格、grader、环境和参考解各可能如何失效？ |
 | [AI Agents That Matter](../ai-agents-that-matter/summary.md) · [原文](https://arxiv.org/abs/2407.01502) | Research | 高分是否只是更多重试、更大预算或较弱的泛化要求？ |
 | [τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment](../tau2-bench/summary.md) · [原文](https://arxiv.org/abs/2506.07982) | Research | 多人共同改变环境时，如何区分推理和协作障碍？ |
