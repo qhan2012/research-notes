@@ -100,7 +100,7 @@ Full third-party originals are archived only when redistribution rights permit i
 
 - [Agent Eval / Testing / Quality：Study & Paper List](notes/topics/agent-eval-testing-quality.md) — six-topic study map, shortest reading path, and practical milestones from collected papers and articles.
 
-- [Anthropic Agent Engineering 阅读地图](notes/topics/anthropic-agent-engineering.md) — curated reading order and Groove experiments; original synthesis, not an official curriculum.
+- [Anthropic Agent Engineering 阅读地图](notes/topics/anthropic-agent-engineering.md) — 26 article-by-article reviews, evidence limitations, official sources, and a Groove KB A/B reading path; original synthesis, not an official curriculum.
 
 - [Harness-level RSI: five complementary research directions](notes/topics/harness-level-rsi.md) — reading map, architecture synthesis and staged experiments.
 
