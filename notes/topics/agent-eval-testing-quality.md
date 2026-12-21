@@ -1,6 +1,6 @@
 # Agent Eval / Testing / Quality：Study & Paper List
 
-更新：2026-12-19。基于本仓库已收录材料整理；这是我们的学习导航，不是新论文、完整领域综述或已实施系统。每条提供本地笔记与原文入口；版本、评级和证据限制以对应笔记为准。研究论文、工程文章与经验清单分别标注，不把经验案例当作受控实验。
+更新：2026-12-20。基于本仓库已收录材料整理；这是我们的学习导航，不是新论文、完整领域综述或已实施系统。主清单提供本地笔记与原文入口；外部导航中的补读资料另标核验范围；版本、评级和证据限制以对应笔记为准。研究论文、工程文章与经验清单分别标注，不把经验案例当作受控实验。
 
 ## 先区分三个问题
 
@@ -109,6 +109,17 @@
 ## 延伸阅读：Anthropic 工程案例
 
 [26 篇逐篇导读](anthropic-agent-engineering.md)补充了与本页相关的工程材料：第 22 篇讨论安全评测的构念与因果设计；第 25 篇讨论生产系统作为 oracle、差分测试与快慢验证循环；第 17、19 篇分别说明自动审批和 honeytokens 的证据边界。这些材料在导读中提供原文与短评，尚未全部建立独立笔记。中文学习站仅作辅助阅读入口，不替代原文。
+
+## 外部资源导航：课程、工具与补读入口
+
+[The Ultimate AI Agent Evals Resource Collection](../agent-evals-resource-collection/summary.md) · [原文](https://generativeprogrammer.com/p/the-ultimate-ai-agent-evals-resource) — Bilgin Ibryam，2026-12-19。资源导航，评分 **4.0/5.0**；已读合集全文，不代表逐项精读其引用资料。它补充课程与工具入口，不替代上面的六主题学习路径。
+
+- **复用已有笔记**：Demystifying evals、Lessons from 12 Evals、AI Agents That Matter 已在本页列出，不重复收录。原合集的 τ-bench 与本页 τ²-Bench 是不同工作。
+- **优先补读 judge 方法**：[Who Validates the Validators?](https://arxiv.org/abs/2404.12272)。已核对摘要，关注人工反馈与 criteria drift；尚未完成全文审查，不独立评分。
+- **优先实践课程**：[Improving Agents With Evals](https://academy.langchain.com/courses/improving-agents-with-evals)。已核对公开大纲及 FAQ，涵盖失败分类、baseline、CI、judge 对齐与线上转离线；尚未完成课程，不独立评分。
+- **按需求查工具**：用原合集的工具章节查找受控执行、trace 观测或实验管理入口；不把目录当成工具效果排行榜，不批量添加未经审查的独立笔记。
+
+我们的使用建议：先做失败分类与最小 baseline，再补对应方法或工具；正式 A/B 固定 grader 版本。单 iteration 的快测仍需完整 loop / holdout 验证，不能由课程完成度或观测面板代替。
 
 ## 如何维护
 

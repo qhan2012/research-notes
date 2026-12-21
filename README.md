@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [The Ultimate AI Agent Evals Resource Collection](notes/agent-evals-resource-collection/summary.md) | Resource Guide | [Original](https://generativeprogrammer.com/p/the-ultimate-ai-agent-evals-resource) | `evaluation` `learning` `agent-harness` | 4.0 |
 | [Lies, Damned Lies, and AI Benchmarks](notes/benchmark-trace-auditing/summary.md) | Engineering | [Original](https://hamel.dev/blog/posts/benchmarks/) | `evaluation` `verification` `observability` `agent-harness` | 4.5 |
 | [Testing for coding agents](notes/testing-for-coding-agents/summary.md) | Engineering | [Original](https://x.com/i/article/2133335290442067968) | `verification` `evaluation` `agent-harness` | 4.5 |
 | [Quantifying infrastructure noise in agentic coding evals](notes/infrastructure-noise-agent-evals/summary.md) | Engineering | [Original](https://www.anthropic.com/research/infrastructure-noise) | `evaluation` `agent-harness` `agent-runtime` | 4.5 |
@@ -98,7 +99,7 @@ Full third-party originals are archived only when redistribution rights permit i
 
 ## Research topics
 
-- [Agent Eval / Testing / Quality：Study & Paper List](notes/topics/agent-eval-testing-quality.md) — six-topic study map, shortest reading path, and practical milestones from collected papers and articles.
+- [Agent Eval / Testing / Quality：Study & Paper List](notes/topics/agent-eval-testing-quality.md) — six-topic study map, shortest reading path, practical milestones, and curated course/tool navigation with explicit review boundaries.
 
 - [Anthropic Agent Engineering 阅读地图](notes/topics/anthropic-agent-engineering.md) — 26 article-by-article reviews, evidence limitations, official sources, and a Groove KB A/B reading path; original synthesis, not an official curriculum.
 
