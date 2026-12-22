@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [How to eval your coding agents](notes/warp-coding-agent-evals/summary.md) | Engineering | [Original](https://www.warp.dev/blog/how-to-eval-your-coding-agents) | `evaluation` `agent-harness` `verification` `observability` | 4.0 |
 | [The Ultimate AI Agent Evals Resource Collection](notes/agent-evals-resource-collection/summary.md) | Resource Guide | [Original](https://generativeprogrammer.com/p/the-ultimate-ai-agent-evals-resource) | `evaluation` `learning` `agent-harness` | 4.0 |
 | [Lies, Damned Lies, and AI Benchmarks](notes/benchmark-trace-auditing/summary.md) | Engineering | [Original](https://hamel.dev/blog/posts/benchmarks/) | `evaluation` `verification` `observability` `agent-harness` | 4.5 |
 | [Testing for coding agents](notes/testing-for-coding-agents/summary.md) | Engineering | [Original](https://x.com/i/article/2133335290442067968) | `verification` `evaluation` `agent-harness` | 4.5 |
