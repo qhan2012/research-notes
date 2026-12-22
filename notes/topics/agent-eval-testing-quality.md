@@ -1,6 +1,6 @@
 # Agent Eval / Testing / Quality：Study & Paper List
 
-更新：2026-12-20。基于本仓库已收录材料整理；这是我们的学习导航，不是新论文、完整领域综述或已实施系统。主清单提供本地笔记与原文入口；外部导航中的补读资料另标核验范围；版本、评级和证据限制以对应笔记为准。研究论文、工程文章与经验清单分别标注，不把经验案例当作受控实验。
+更新：2026-12-21。基于本仓库已收录材料整理；这是我们的学习导航，不是新论文、完整领域综述或已实施系统。主清单提供本地笔记与原文入口；外部导航中的补读资料另标核验范围；版本、评级和证据限制以对应笔记为准。研究论文、工程文章与经验清单分别标注，不把经验案例当作受控实验。
 
 ## 先区分三个问题
 
@@ -74,6 +74,7 @@
 
 | 阅读材料 | 类型 | 阅读问题 |
 | --- | --- | --- |
+| [How to eval your coding agents](../warp-coding-agent-evals/summary.md) · [原文](https://www.warp.dev/blog/how-to-eval-your-coding-agents) | Engineering | 如何从 PR＋trace 重建任务，并比较 review / research 配置的质量、成本和延迟？如何避免成功样本偏差和人工 steers 泄漏？ |
 | [TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces](../tracedance/summary.md) · [原文](https://arxiv.org/abs/2609.33295) | Research | 如何从日志构建决策点测试？为什么下一轮续写不等于真实执行？ |
 | [How we do agent evals at Together AI](../together-ai-agent-evals/summary.md) · [原文](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai) | Engineering | 如何用真实任务比较文档、工具和 Skill，并从成功轨迹发现绕路？ |
 | [Automating eval design and hillclimbing with Claude](../automating-eval-design-and-hillclimbing/summary.md) · [原文](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) | Engineering | 如何约束修改、回滚候选，并防止反复选择污染保留集？ |
