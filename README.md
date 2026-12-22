@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [Google Cloud Agent 架构参考：组件、设计模式与生产系统](notes/google-agent-architecture-guides/summary.md) | Engineering | [Components](https://docs.cloud.google.com/architecture/choose-agentic-ai-architecture-components) · [Patterns](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) · [Production](https://docs.cloud.google.com/architecture/multiagent-ai-system) | `agent-harness` `orchestration` `tools` `security` `evaluation` | 4.0 |
 | [RSI 为什么应当被视作基础建设？](notes/rsi-as-infrastructure/summary.md) | Insight | [Original](https://wanshuiyin.github.io/ARIS-in-AI-Offer/blogs/rsi_as_infrastructure.html) | `rsi` `agent-harness` `learning` `evaluation` `gpu-systems` | 4.5 |
 | [How to eval your coding agents](notes/warp-coding-agent-evals/summary.md) | Engineering | [Original](https://www.warp.dev/blog/how-to-eval-your-coding-agents) | `evaluation` `agent-harness` `verification` `observability` | 4.0 |
 | [The Ultimate AI Agent Evals Resource Collection](notes/agent-evals-resource-collection/summary.md) | Resource Guide | [Original](https://generativeprogrammer.com/p/the-ultimate-ai-agent-evals-resource) | `evaluation` `learning` `agent-harness` | 4.0 |
