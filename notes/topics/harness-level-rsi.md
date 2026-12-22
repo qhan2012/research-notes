@@ -68,3 +68,9 @@ Related notes: [Freehand](../freehand/summary.md), [TrajectoryStore](../trajecto
 ## Evidence boundaries
 
 All five are preprints reviewed through versioned official HTML. No source-code audit or independent replication. The supplied social-media synopsis is a discovery pointer, not a verified additional source; figures and metrics in individual notes are tied to paper sections/tables. Combined architecture, research phases and experiment plan are independent proposals. The topic note is not a sixth scored literature entry.
+
+## Extension: RSI as infrastructure
+
+[RSI 为什么应当被视作基础建设？](../rsi-as-infrastructure/summary.md) · [Original](https://wanshuiyin.github.io/ARIS-in-AI-Offer/blogs/rsi_as_infrastructure.html) · Editorial rating: 4.5/5.0. This December 2026 synthesis connects harness changes with data, training and infrastructure. It is a separate analysis article, not a sixth paper in the five-paper map above, and does not demonstrate a unified end-to-end system.
+
+Our proposed follow-up is a factorial comparison of improver versions and history access (none, old KB, new KB), with the same target version, tasks, evaluation protocol and budget. Measure independently verified target improvement, regressions and cost to reach a threshold. This separates experience reuse from improved research ability; it remains a proposed experiment. Full-loop validation and repeated searches are necessary beyond iteration screening. The article's cited papers retain separate evidence and review boundaries.

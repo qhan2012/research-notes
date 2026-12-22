@@ -75,6 +75,7 @@
 | 阅读材料 | 类型 | 阅读问题 |
 | --- | --- | --- |
 | [How to eval your coding agents](../warp-coding-agent-evals/summary.md) · [原文](https://www.warp.dev/blog/how-to-eval-your-coding-agents) | Engineering | 如何从 PR＋trace 重建任务，并比较 review / research 配置的质量、成本和延迟？如何避免成功样本偏差和人工 steers 泄漏？ |
+| [RSI 为什么应当被视作基础建设？](../rsi-as-infrastructure/summary.md) · [原文](https://wanshuiyin.github.io/ARIS-in-AI-Offer/blogs/rsi_as_infrastructure.html) | Insight | 如何区分任务收益、经验积累和改进者能力提升？如何保存失败实验并对齐完整研发预算？（综合分析，引用工作未全部独立复核。） |
 | [TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces](../tracedance/summary.md) · [原文](https://arxiv.org/abs/2609.33295) | Research | 如何从日志构建决策点测试？为什么下一轮续写不等于真实执行？ |
 | [How we do agent evals at Together AI](../together-ai-agent-evals/summary.md) · [原文](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai) | Engineering | 如何用真实任务比较文档、工具和 Skill，并从成功轨迹发现绕路？ |
 | [Automating eval design and hillclimbing with Claude](../automating-eval-design-and-hillclimbing/summary.md) · [原文](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) | Engineering | 如何约束修改、回滚候选，并防止反复选择污染保留集？ |
