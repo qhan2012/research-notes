@@ -93,6 +93,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [Agentic Geometric Perception](notes/agentic-geometric-perception/summary.md) | Research | [Original](https://arxiv.org/abs/2612.06322) | `agent-harness` `tools` `verification` `evaluation` | 4.5 |
 | [What Is Agent State?](notes/agent-state-lifecycle/summary.md) | Engineering | [Original](https://x.com/i/article/2128908564970520577) | `agent-runtime` `memory` `verification` `security` `observability` | 4.0 |
 | [A practical guide to shipping with Claude Code](notes/shipping-with-claude-code/summary.md) | Engineering | [Original](https://x.com/i/article/2125456204969512961) | `agent-harness` `orchestration` `verification` `skills` `evaluation` | 4.5 |
+| [Everything you need to take an agent to production](notes/production-agent-serving/summary.md) | Engineering | [Original](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production) | `agent-runtime` `orchestration` `security` `evaluation` | 4.0 |
 
 Tags are listed in each note's YAML frontmatter and mirrored here. Use GitHub repository search or locally run `rg -l '^  - memory$' notes -g summary.md` to find entries by tag.
 

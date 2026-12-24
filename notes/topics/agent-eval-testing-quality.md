@@ -1,6 +1,6 @@
 # Agent Eval / Testing / Quality：Study & Paper List
 
-更新：2026-12-23。基于本仓库已收录材料整理；这是我们的学习导航，不是新论文、完整领域综述或已实施系统。主清单提供本地笔记与原文入口；外部导航中的补读资料另标核验范围；版本、评级和证据限制以对应笔记为准。研究论文、工程文章与经验清单分别标注，不把经验案例当作受控实验。
+更新：2026-12-24。基于本仓库已收录材料整理；这是我们的学习导航，不是新论文、完整领域综述或已实施系统。主清单提供本地笔记与原文入口；外部导航中的补读资料另标核验范围；版本、评级和证据限制以对应笔记为准。研究论文、工程文章与经验清单分别标注，不把经验案例当作受控实验。
 
 ## 先区分三个问题
 
@@ -88,6 +88,8 @@
 | 阅读材料 | 类型 | 阅读问题 |
 | --- | --- | --- |
 | [Enterprise Agent Observability: How to Debug, Trace and Audit Autonomous AI Systems in Production](../enterprise-agent-observability/summary.md) · [原文](https://x.com/i/article/2131597775909650433) | Insight | 如何处理外部写操作 unknown、重复执行和跨 agent 关联？（经验设计清单，非效果实验。） |
+
+补充：[Production agent serving](../production-agent-serving/summary.md)（LangChain 工程指南）将恢复、插话、身份与凭据、记忆归属和评测联系起来。阅读时区分 checkpoint 与外部副作用恢复，使用故障注入检查运行时契约；厂商产品声明未经过本仓库部署验证。
 
 ## 对应的实践作业
 
