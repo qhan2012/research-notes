@@ -1,6 +1,6 @@
 # Agent Eval 项目实践路线：从 Groove KB A/B 到持续回归
 
-状态：设计提案，尚未实现或验证。更新：2026-12-23。
+状态：设计提案，尚未实现或验证。更新：2026-12-26。
 本文是用户与助手共同整理的综合设计，不是某篇文章的摘要，也不对方案本身打阅读评分。
 
 ## 1. 目标与范围
@@ -264,3 +264,70 @@ CI 区分通过、失败与评测基础设施错误；随机质量门禁依照�
 - 原文 H0–H6 是教学组织方式，不作为必须逐层实现的成熟度标准；人类在同样工具下失败也不能单独证明模型没有问题。
 
 关联现有 [Testing / Verification 学习材料](../notes/topics/agent-eval-testing-quality.md) 与 [Anthropic 工程导读](../notes/topics/anthropic-agent-engineering.md)。本节的退出条件是能提供可追溯的诊断、回归和独立验证报告，不承诺某类失败永不再出现。
+
+
+## 15. 大任务委派与候选晋升契约
+
+2026-12-26 补充。依据 [Addy 委派实践](../notes/claude-code-best-practices/summary.md)、[GEPA 教程批注](../notes/gepa/summary.md)、[workspace-first 架构](../notes/workspace-first-agents/summary.md) 形成的综合设计；尚未在 Groove 实现或运行。
+
+### 委派前与交付后的最小字段
+
+| 阶段 | 必须记录 | 检查方式 |
+| --- | --- | --- |
+| 委派前 | objective、allowed_changes、hard_constraints、budget、acceptance_version、baseline_version | 缺少关键条件时先补全；权限与资源上限在外部执行 |
+| 执行后 | candidate_version、parent_version、artifact_refs、checks_run、unchecked_items、decisions、stop_reason | 命令关联退出码、产物版本和实际结果；缺证据不记通过 |
+| 晋升时 | evaluation_split、grader_version、baseline/candidate 配对结果、完整 loop 结果、成本、decision | accepted / rejected / inconclusive；记录理由及回滚目标 |
+
+stop_reason 区分 completed、blocked、budget-exhausted、infra-error。运行停止不改变已晋升版本；即使 agent 自报 completed，独立判定仍可 rejected 或 inconclusive。快速自检用于运行中纠错，最终验收使用候选无权修改的 oracle。Checks 失败、超时或不可用不能默认放行。
+
+### 四个必须能识别的反例
+
+| 反例 | 预期判定 |
+| --- | --- |
+| 单元测试通过，但应用启动或关键路径失败 | 拒绝；补充与交付目标匹配的 smoke / E2E |
+| Stop hook 退出或预算耗尽，任务仍未达到目标 | 记录真实停止原因；不得自动晋升 |
+| 候选改写检查脚本后得到全绿 | 原受保护 oracle 下重新检查；规则变更另行审定 |
+| 单 iteration 改善，但后续 loop 成本或失败率上升 | 依预定完整任务标准拒绝或判证据不足 |
+
+单模块变更仍需共同 snapshot、隔离写入、固定依赖和重复试验；不同远程响应不能被当成已控制变量。Challenger 应提供可复现反例或测试，模型共识不是 oracle。
+
+### GEPA 搜索与发布的分层
+
+先保留固定策略、同反馈的贪心反思、GEPA 三组。反思与预算调整使用 feedback/dev；逐样本 Pareto 选择用于探索互补候选，发布仍由预先定义的综合指标与硬约束决定。不能把候选池当作已经验证的运行时 router。
+
+保持“单轮初筛 → 多任务选择 → 完整 loop → locked test”的顺序。Locked test 的任务、分数和失败轨迹不能反馈给本轮候选生成、预算分配、KB 或 rubric。测试结果一旦被用于改动，后续确认需新的独立数据；不靠改名维持所谓隐藏集。
+
+### 测试优化器是否也变强
+
+沿用 [RSI 专题](../notes/topics/harness-level-rsi.md) 的 improver × history 因子实验：新旧 improver 编辑同一 target，各自匹配无历史、旧 KB、新 KB 条件，固定可编辑范围、模型、评测和研发总预算。多次独立搜索，按搜索 run 和任务族保留相关性；比较目标增益、退化率和达到阈值所需成本。只改变 target 得分不足以证明改进能力提升。
+
+交付退出条件：上述反例均可被正确识别；能给每个候选提供真实运行证据与三态决策。此处只完成了设计，runner 与实验尚待实现。
+
+## 16. 人工负责目标，自动化负责可检验步骤
+
+2026-12-26 补充。Morgan Linton 的 [Why you can’t build great evals using only AI](https://blog.morganlinton.com/essays/why-you-cant-build-great-evals-using-only-ai/)（2026-12-23，2026-12-26 读取作者博客全文）提醒人类需要定义质量和任务价值。它是经验观点，没有证明 eval 永远无法自动化；不新增独立条目或评分，仅保留链接和我们的分析，不归档全文。
+
+把三项职责分开：
+
+1. **目标与风险取舍**：领域责任人定义成功、不允许的副作用与可接受成本；记录规则来源和决策人。
+2. **任务与测试生成**：AI 可以草拟案例、挖掘边界和生成测试；人工或独立 oracle 检查可解性、歧义、泄漏及真实代表性。
+3. **评分与校准**：确定性检查覆盖可执行性质；开放判断需专家样本与独立校准。人也可能错误，保存分歧及裁决，不能把人工标签直接等同绝对真值。
+
+最小交付物是 rubric 变更记录：criterion_id、业务依据、正反例、歧义／分歧、裁决、版本、开发样本和独立校准样本引用。先在开发数据改 rubric，再冻结并校准；不得用同批标签同时修 judge 和宣称其泛化。
+
+验收同时报告误接收、误拒绝、各类样本量和不确定性；κ 或总体一致率只是辅助，不设跨业务通用阈值。测试集生成自同一手册不自动保证题目与 gold 无误；需要检查矛盾、遗漏与推断。具体阈值依失败后果和实际分布预先确定。
+
+## 17. 本轮阅读 follow-up 记录
+
+范围：最近讨论、截至 2026-12-26 已完成评估的六个来源。这里只记录笔记层完成情况，不代表执行了文中实验或部署功能。
+
+| 来源 | 本轮处理 | 状态／下一步 |
+| --- | --- | --- |
+| Addy：How to hand Claude Code bigger work | 增补已有 Claude Code 笔记与 source；本路线 §15 | 文档完成；运行与验收分离仍待 runner 实现 |
+| FishWoWaterA：GEPA / RSI 教程 | 增补 GEPA；修正 hidden-test 调参和层级解读 | 文档完成；按既有三组对照做实验 |
+| Khalid：How to Build Agents That Scale | 新增 workspace-first 笔记，静态检查 companion eval | 文档完成；未运行 agent 或部署企业隔离 |
+| Morgan Linton：only-AI evals | 本路线 §16 的 rubric ownership 与校准契约 | 文档完成；无独立观点文章条目 |
+| Cloris：Agent Eval 全景图 | Eval 专题的外部导航与证据边界 | 导航完成；引用论文未逐篇复核 |
+| Benchmark Radar | Eval 专题的资源入口与使用限制 | 导航完成；不批量采集数据，不采纳 RSI 奇点判断 |
+
+Boris 的 2026-12-23 工作流补充与 LangChain production serving 已在此前 PR 中完成，本轮不重复收录。新链接仍逐条评估，不自动视为批准所有引用文章。

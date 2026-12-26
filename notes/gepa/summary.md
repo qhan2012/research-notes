@@ -106,6 +106,26 @@ B、C 使用相同任务划分、reflection model、可修改字段与预算。�
 
 相关笔记：[Public evals](../public-evals/summary.md)、[Eval hillclimbing](../automating-eval-design-and-hillclimbing/summary.md)、[Knowledge infrastructure](../company-knowledge-infrastructure/summary.md)。
 
+## 2026-12-26 补读：GEPA 中文推演与工程修正
+
+[一文读懂 Agent RSI（Harness 自进化）](https://x.com/i/article/2136869084155572224)（我喜欢秋天 / @FishWoWaterA）将 GEPA、A-MEM、AFlow、AlphaEvolve、DGM、Hyperagents 按可修改对象组织成六类，并给出教学轨迹与工程清单。补充阅读价值 **4.0/5**：机制解释具体、构造示例有标注、承认成本与泛化边界；不是新的算法或复现实验，不单独索引。
+
+### 与原论文核对的内容
+
+- Algorithms 1–2 的单模块变异、小批次筛选、逐样本最优候选与支配剪枝、按领先样本数采样，主要描述一致。
+- Table 1 的 IFBench：最佳 prompt 在 678 次 rollout 时找到，完整 GEPA 优化预算为 3,593 次，GRPO 为 24,000 次。“约 35 倍”采用前一种口径，不是完整训练／推理费用比。
+- Qwen3-8B 的 GEPA+Merge 综合分低于 GEPA；合并必须重测。该结果本身不能确定退化的因果机制。
+
+### 收录时保留的修正
+
+1. 六类是教学分类，不是严格继承关系、互斥集合或收益递增阶梯。当前 GEPA 实现也支持代码等文本候选；扩大修改范围不保证更好的收益或更难的验证，具体取决于性质与 oracle。
+2. 文中 §6.2 建议按“候选在隐藏测试集上的表现调整分配”，与测试隔离原则冲突。预算和搜索策略在 dev 上调整；locked test 仅在配置冻结后使用。查看结果并据此修改后，应把该批数据视为已消耗的开发信息。
+3. 单模块修改减少同时变化的因素，不自动完成因果归因。模型采样、外部数据、检索和环境仍需配对控制；重复试验保留任务层聚合。
+4. 多维指标能降低部分投机空间，但不是防 reward hacking 的充分条件；仍需独立 oracle、评分器权限隔离和明确失败处理。
+5. 任务表现提升与优化器改进能力提升分别验证。后者须在同目标、同任务与预算下比较新旧 improver，不能只观察 solver 得分。
+
+落地继续采用本页既有 A/B/C（固定策略、贪心反思、GEPA）对照，不同时改变 grader。单 iteration 只用于预筛，完整 loop 与封存任务负责验收。具体补充见 [实践路线 §15](../../plans/agent-eval-project-roadmap.md#15-大任务委派与候选晋升契约)。
+
 ## Rating rationale
 
 4.5/5：有具体算法、公开实现和任务对照，能作为反思式策略优化的实用 baseline。扣分在于结果依赖任务、模型、反馈与预算，复杂 harness 上仍需工程适配和独立验证。评分是长期参考价值判断，不是对 Groove 实验效果的预测。

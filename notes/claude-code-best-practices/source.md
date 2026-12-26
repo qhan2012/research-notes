@@ -20,3 +20,15 @@ The summary uses the official page as the primary source, as read on 2026-12-01.
 - **Evidence boundary:** Read the thread text via mirrors; did not inspect every attached video/image, test the product features, or independently verify team-wide reliability claims. Linked articles were not automatically collected.
 - **Archive status:** Link-only. No complete thread text, images, or videos are archived here.
 - **Integration:** Dated supplement in the existing summary; prior documentation and workspace-setup material retained. Groove recommendations are our unvalidated extrapolation. No separate index entry or change to the existing note's rating.
+
+## Supplement: How to hand Claude Code bigger work
+
+- Author: Addy Osmani (@addyosmani)
+- Canonical article: https://x.com/i/article/2135994655087202304
+- Discovery post: https://x.com/addyosmani/status/2136723307953262903
+- Access date: 2026-12-26
+- Publication date: not independently established for the article; do not infer it from the access date.
+- Reading route: FxTwitter public article mirror; read all 12 tips and conclusion, including embedded textual examples. Attached demonstrations were not independently replayed.
+- Primary verification: https://code.claude.com/docs/en/hooks#stop (continuation cap and reset behavior); https://code.claude.com/docs/en/ship-command (PR preparation workflow). These are living docs.
+- Scope: practitioner tutorial, not a controlled study. Product commands are version-sensitive; no feature installation or runtime testing performed.
+- Archive status: links and original analysis only; no complete article or media archived. Integrated into the existing note, without a separate indexed rating.

@@ -74,3 +74,12 @@ All five are preprints reviewed through versioned official HTML. No source-code 
 [RSI 为什么应当被视作基础建设？](../rsi-as-infrastructure/summary.md) · [Original](https://wanshuiyin.github.io/ARIS-in-AI-Offer/blogs/rsi_as_infrastructure.html) · Editorial rating: 4.5/5.0. This December 2026 synthesis connects harness changes with data, training and infrastructure. It is a separate analysis article, not a sixth paper in the five-paper map above, and does not demonstrate a unified end-to-end system.
 
 Our proposed follow-up is a factorial comparison of improver versions and history access (none, old KB, new KB), with the same target version, tasks, evaluation protocol and budget. Measure independently verified target improvement, regressions and cost to reach a threshold. This separates experience reuse from improved research ability; it remains a proposed experiment. Full-loop validation and repeated searches are necessary beyond iteration screening. The article's cited papers retain separate evidence and review boundaries.
+
+
+## 2026-12-26 follow-up: optimizer evidence and promotion
+
+The [GEPA note](../gepa/summary.md) now includes an annotated Chinese tutorial. Its six groups of editable objects are a teaching taxonomy, not a universal maturity ladder. Fixed-optimizer search can improve the target without improving the optimizer itself.
+
+Use the [delegation and promotion contract](../../plans/agent-eval-project-roadmap.md#15-大任务委派与候选晋升契约) to separate stopping, screening and accepting a candidate. It specifies immutable evidence, protected acceptance checks, feedback/dev versus locked-test boundaries, and the improver × history experiment introduced above. Single-iteration gains still require full-loop confirmation.
+
+[Workspace-first agents](../workspace-first-agents/summary.md) adds an engineering example of versioned instructions and checks. Its companion eval runs two reconciliation fixtures, not the agent; a patch to its checker is not evidence of autonomous learning. All Groove experiments remain proposals.

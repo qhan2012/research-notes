@@ -1,6 +1,6 @@
 # Agent Eval / Testing / Quality：Study & Paper List
 
-更新：2026-12-24。基于本仓库已收录材料整理；这是我们的学习导航，不是新论文、完整领域综述或已实施系统。主清单提供本地笔记与原文入口；外部导航中的补读资料另标核验范围；版本、评级和证据限制以对应笔记为准。研究论文、工程文章与经验清单分别标注，不把经验案例当作受控实验。
+更新：2026-12-26。基于本仓库已收录材料整理；这是我们的学习导航，不是新论文、完整领域综述或已实施系统。主清单提供本地笔记与原文入口；外部导航中的补读资料另标核验范围；版本、评级和证据限制以对应笔记为准。研究论文、工程文章与经验清单分别标注，不把经验案例当作受控实验。
 
 ## 先区分三个问题
 
@@ -131,6 +131,26 @@
 ## 架构参考：Google Cloud 三篇指南
 
 [组件、设计模式与生产系统](../google-agent-architecture-guides/summary.md)将三篇官方指南作为一组参考，分别讨论组件选型、编排结构与生产运行。适合检查工具契约、循环退出、权限、故障模拟及持续评估；不将多 agent 或 critic 当作质量保证。模式选择仍需同任务、同预算的 A/B，第三方“20 步课程”仅作发现入口。
+
+## 2026-12-26 补充：阅读入口与实践跟进
+
+以下导航不新增独立文章评分；仅将已读来源接到现有学习路径，不能视为其全部引用均已核实。
+
+| 来源 | 使用方式 | 证据边界 |
+| --- | --- | --- |
+| [Cloris：Agent Eval 全景图（2026.12）](https://x.com/i/article/2135894739916619776) · [分享帖](https://x.com/clorissignal/status/2135966853952569609) | 按应用场景与横向质量维度找补读方向；避免只看总分 | 经 FxTwitter 读取正文；附图及所有引文未逐项审查。经验预算阈值不是通用上线标准，审计数字须回到原报告核对分母和版本 |
+| [Benchmark Radar](https://github.com/ktwu01/benchmark-radar) · [发现帖](https://x.com/ktwu01/status/2136528963866370247) | 查 benchmark 的原论文、实现和成绩出处，再审查与本地任务的匹配度 | 读取 README，未运行 CLI、审计整个目录或下载数据。记录量不是独立高质量 benchmark 数；BFE 层级不等于模型难度或 RSI 能力证明；使用数据前另查相应许可 |
+| [Morgan Linton：only-AI evals](https://blog.morganlinton.com/essays/why-you-cant-build-great-evals-using-only-ai/) | 思考谁定义成功与风险取舍 | 已读作者博客；经验观点不是自动化不可能性证明。落实为 [rubric ownership 作业](../../plans/agent-eval-project-roadmap.md#16-人工负责目标自动化负责可检验步骤) |
+
+补充核验说明：Benchmark Radar 为动态目录，README 与仓库简介的来源计数可不一致，不记录为固定覆盖保证。BFE 论文尚未完成全文审查，暂不独立评分；发现帖关于 RSI 的推断不作为本库结论。Cloris 的审计数据也不直接转录为门禁依据。
+
+已落地到笔记的工程材料：
+
+- [Claude Code / Addy 委派补充](../claude-code-best-practices/summary.md)：启动验证、独立 challenger、交付证据，以及 Stop hook 与合并门禁的区别。
+- [GEPA 教程批注](../gepa/summary.md)：逐样本候选选择、完整费用口径与不可用于调参的 locked test。
+- [Workspace-first agents](../workspace-first-agents/summary.md)：区分脚本测试、agent 测试和平台验收。
+
+这些来源形成 [实践路线 §15–17](../../plans/agent-eval-project-roadmap.md#15-大任务委派与候选晋升契约) 的验收契约与 follow-up 记录。文档已整理，Groove runner 和对照实验尚未实现。
 
 ## 如何维护
 
