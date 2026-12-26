@@ -8,6 +8,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [How to Build Agents That Scale](notes/workspace-first-agents/summary.md) | Engineering | [Original](https://x.com/i/article/2130150465413206016) | `agent-harness` `context-engineering` `verification` `security` | 4.0 |
 | [Google Cloud Agent 架构参考：组件、设计模式与生产系统](notes/google-agent-architecture-guides/summary.md) | Engineering | [Components](https://docs.cloud.google.com/architecture/choose-agentic-ai-architecture-components) · [Patterns](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) · [Production](https://docs.cloud.google.com/architecture/multiagent-ai-system) | `agent-harness` `orchestration` `tools` `security` `evaluation` | 4.0 |
 | [RSI 为什么应当被视作基础建设？](notes/rsi-as-infrastructure/summary.md) | Insight | [Original](https://wanshuiyin.github.io/ARIS-in-AI-Offer/blogs/rsi_as_infrastructure.html) | `rsi` `agent-harness` `learning` `evaluation` `gpu-systems` | 4.5 |
 | [How to eval your coding agents](notes/warp-coding-agent-evals/summary.md) | Engineering | [Original](https://www.warp.dev/blog/how-to-eval-your-coding-agents) | `evaluation` `agent-harness` `verification` `observability` | 4.0 |
@@ -47,7 +48,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [How the Claude Code team does code review](notes/claude-code-review/summary.md) | Engineering | [Original](https://claude.dev/blog/solving-code-review-at-anthropic/) | `verification` `evaluation` `agent-harness` | 4.5 |
 | [Critical thinking when agents do the work](notes/critical-thinking-agents/summary.md) | Insight | [Original](https://x.com/addyosmani/status/2117512471930167377) | `human-ai` `verification` | 4.0 |
 | [How to Build a Multi-Agent Orchestrator from Scratch](notes/multi-agent-orchestrator-from-scratch/summary.md) | Engineering | [Original](https://x.com/ErwinWu000/status/2127418399672463751) | `multi-agent` `orchestration` `agent-runtime` `agent-harness` | 4.0 |
-| [Best practices for Claude Code — with Boris’s 2026-12-23 workflow update](notes/claude-code-best-practices/summary.md) | Official docs + practitioner update | [Original](https://code.claude.com/docs/en/best-practices) | `agent-harness` `context-engineering` `skills` `verification` `security` | 4.5 |
+| [Best practices for Claude Code — Boris workflow and Addy delegation updates](notes/claude-code-best-practices/summary.md) | Official docs + practitioner update | [Original](https://code.claude.com/docs/en/best-practices) | `agent-harness` `context-engineering` `skills` `verification` `security` | 4.5 |
 | [Scaling Managed Agents: Decoupling the brain from the hands](notes/scaling-managed-agents/summary.md) | Engineering | [Original](https://www.anthropic.com/research/managed-agents) | `agent-harness` `agent-runtime` `context-engineering` `orchestration` | 4.5 |
 | [Building always-on agents](notes/building-always-on-agents/summary.md) | Engineering | [Original](https://claude.com/resources/articles/building-always-on-agents) | `agent-runtime` `orchestration` `memory` `security` | 4.0 |
 | [Harness design for long-running application development](notes/harness-design-long-running-apps/summary.md) | Engineering | [Original](https://www.anthropic.com/research/harness-design-long-running-apps) | `agent-harness` `multi-agent` `orchestration` `evaluation` `verification` | 4.5 |
@@ -85,7 +86,7 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 | [How to Build an Internal AI Team From Scratch](notes/internal-ai-team/summary.md) | Insight | [Original](https://x.com/joshcons0/status/2128205536097103969) | `human-ai` `product-strategy` `strategy` `evaluation` | 4.0 |
 | [Lessons from 12 Evals: Where They Break and What to Measure Instead](notes/public-evals/summary.md) | Engineering | [Original](https://eugeneyan.com/writing/public-evals) | `evaluation` `verification` `agent-harness` | 4.5 |
 | [How to build your knowledge infrastructure](notes/company-knowledge-infrastructure/summary.md) | Insight | [Original](https://x.com/i/article/2125074598740058113) | `memory` `knowledge-management` `agent-harness` `human-ai` | 4.0 |
-| [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](notes/gepa/summary.md) | Research | [Original](https://arxiv.org/abs/2507.19457) | `evaluation` `agent-harness` `strategy` `rsi` | 4.5 |
+| [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](notes/gepa/summary.md) | Research + annotated tutorial | [Original](https://arxiv.org/abs/2507.19457) | `evaluation` `agent-harness` `strategy` `rsi` | 4.5 |
 | [Simplicity is Enough: ReAct Agents for Prompt Optimization](notes/reapo/summary.md) | Research | [Original](https://arxiv.org/abs/2611.36061) | `evaluation` `agent-harness` `strategy` `rsi` | 4.5 |
 | [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](notes/memory-evolution-failure-modes/summary.md) | Research | [Original](https://arxiv.org/abs/2611.39847) | `memory` `evaluation` `verification` `rsi` | 4.5 |
 | [Learning to Learn Experiential Knowledge](notes/notetaker/summary.md) | Research | [Original](https://arxiv.org/abs/2612.06319) | `memory` `learning` `evaluation` `rsi` | 4.5 |
@@ -111,4 +112,4 @@ Full third-party originals are archived only when redistribution rights permit i
 
 ## Practice roadmaps
 
-- [Agent Eval 项目实践路线：从 Groove KB A/B 到持续回归](plans/agent-eval-project-roadmap.md) — original design synthesis: phases, deliverables, acceptance criteria, and corrections to the user-provided 12-project checklist; not an article rating or implemented system.
+- [Agent Eval 项目实践路线：从 Groove KB A/B 到持续回归](plans/agent-eval-project-roadmap.md) — original design synthesis: phases, deliverables, acceptance criteria, corrections to the user-provided 12-project checklist, delegation/promotion contracts, and rubric ownership; not an article rating or implemented system.
