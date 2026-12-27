@@ -8,6 +8,10 @@ Add a paper, engineering article, essay, or agent skill by sharing its URL with 
 
 | Title | Type | Source | Tags | Rating / 5 |
 | --- | --- | --- | --- | ---: |
+| [Designing an Agent You Can Evaluate](notes/testable-agent-evals/summary.md) | Engineering | [Original](https://x.com/i/article/2136347405394366464) | `evaluation` `agent-harness` `verification` `observability` | 4.0 |
+| [How we build (and build for) internal agents at Baseten](notes/baseten-internal-agents/summary.md) | Engineering | [Original](https://www.baseten.co/blog/how-we-build-and-build-for-internal-agents-at-baseten/) | `agent-harness` `context-engineering` `evaluation` `observability` | 4.0 |
+| [R³: One Model, Three Roles, and the Ability to Improve the Improver](notes/r3-improve-the-improver/summary.md) | Research | [Original](https://arxiv.org/abs/2612.35479) | `rsi` `model-editing` `evaluation` `learning` | 4.0 |
+| [Agent Harness 运行时架构拆解：补数超时与状态恢复](notes/agent-runtime-recovery/summary.md) | Engineering | [Original](https://x.com/i/article/2134950161549803520) | `agent-runtime` `verification` `security` `observability` | 4.0 |
 | [How to Build Agents That Scale](notes/workspace-first-agents/summary.md) | Engineering | [Original](https://x.com/i/article/2130150465413206016) | `agent-harness` `context-engineering` `verification` `security` | 4.0 |
 | [Google Cloud Agent 架构参考：组件、设计模式与生产系统](notes/google-agent-architecture-guides/summary.md) | Engineering | [Components](https://docs.cloud.google.com/architecture/choose-agentic-ai-architecture-components) · [Patterns](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) · [Production](https://docs.cloud.google.com/architecture/multiagent-ai-system) | `agent-harness` `orchestration` `tools` `security` `evaluation` | 4.0 |
 | [RSI 为什么应当被视作基础建设？](notes/rsi-as-infrastructure/summary.md) | Insight | [Original](https://wanshuiyin.github.io/ARIS-in-AI-Offer/blogs/rsi_as_infrastructure.html) | `rsi` `agent-harness` `learning` `evaluation` `gpu-systems` | 4.5 |
