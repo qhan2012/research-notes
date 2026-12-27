@@ -83,3 +83,10 @@ The [GEPA note](../gepa/summary.md) now includes an annotated Chinese tutorial. 
 Use the [delegation and promotion contract](../../plans/agent-eval-project-roadmap.md#15-大任务委派与候选晋升契约) to separate stopping, screening and accepting a candidate. It specifies immutable evidence, protected acceptance checks, feedback/dev versus locked-test boundaries, and the improver × history experiment introduced above. Single-iteration gains still require full-loop confirmation.
 
 [Workspace-first agents](../workspace-first-agents/summary.md) adds an engineering example of versioned instructions and checks. Its companion eval runs two reconciliation fixtures, not the agent; a patch to its checker is not evidence of autonomous learning. All Groove experiments remain proposals.
+
+
+## Extension: R³ and measuring the improver
+
+[R³: One Model, Three Roles](../r3-improve-the-improver/summary.md) is a separate weight-editing preprint, not another fixed-weight harness result. It distinguishes solving, editing a solver, and producing a better editor. Its fresh-seed retest still uses the same problems; its proposer comparison is one step on a development panel.
+
+Use it to strengthen the existing improver × history experiment: report task outcomes separately from the optimization score, repeat searches with fixed-proposer controls, and confirm on reserved tasks. Selection curves alone do not establish compounding RSI. This reference does not change the original five-paper map or imply that their mechanisms have been combined or replicated.
